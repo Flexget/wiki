@@ -11,15 +11,19 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---e1998795dd40abeed7f1fba9edcede50a6668893--->
+<!---53927a1d305276acc168d0c913dc7c305b6a8e50--->
 
-## 3.22.18.dev (unreleased)
+## 3.22.19.dev (unreleased)
+
+<!---4585d736ef64d7337afafeab98fe378630bc9ba4--->
+
+## 3.22.18 (2026-12-06)
+
+[all commits](https://github.com/Flexget/Flexget/compare/v3.22.17...v3.22.18)
 
 ### Fixed
 
 - series - Preserve final season in custom IDs- series - Preserve final season in custom IDs
-
-<!---0bd27104d90a9d861a28828a9d5ce409e8be0865--->
 
 ## 3.22.17 (2026-12-04)
 
