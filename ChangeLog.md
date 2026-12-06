@@ -11,9 +11,13 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---5cbcb89727d339f1201c3c7af71fbbe6635929e3--->
+<!---e1998795dd40abeed7f1fba9edcede50a6668893--->
 
 ## 3.22.18.dev (unreleased)
+
+### Fixed
+
+- series - Preserve final season in custom IDs- series - Preserve final season in custom IDs
 
 <!---0bd27104d90a9d861a28828a9d5ce409e8be0865--->
 
