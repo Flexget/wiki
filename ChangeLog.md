@@ -11,11 +11,16 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---5e4387a1d4000d789415015244ecaadfdd602238--->
+<!---9675ee599c7b035bb93dd3d93850ab1ea3d7894b--->
 
-## 3.22.24.dev (unreleased)
+## 3.22.25.dev (unreleased)
 
-<!---6f681b1018e16ca26147f908f7383f0adf5c07de--->
+<!---3a65bea8de43cd82c0bb732e4838d507407bda16--->
+
+## 3.22.24 (2026-12-21)
+
+[all commits](https://github.com/Flexget/Flexget/compare/v3.22.23...v3.22.24)
+
 
 ## 3.22.23 (2026-12-16)
 
