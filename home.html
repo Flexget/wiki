@@ -2,63 +2,79 @@
 title: Home
 description: 
 published: true
-date: 2026-09-11T21:57:07.153Z
+date: 2026-12-27T03:02:41.630Z
 tags: 
 editor: code
 dateCreated: 2022-09-18T04:52:44.526Z
 -->
 
 <section
-  class="about header-main row"
   id="security-bulletin"
-  style="
-    background: #ffeaea;
-    margin: 0;
-    padding: 18px 0;
-    border-top: 2px solid #e3342f;
-    border-bottom: 2px solid #e3342f;
-  "
+  class="about header-main row"
+  style="margin: 0 0 24px 0; padding: 0;"
 >
-  <div class="container" style="padding:0;">
-    <div class="row" style="margin:0;">
-      <div class="col-lg-12 text-center" style="padding:0;">
-        <h2 class="toc-header"
-            id="security-bulletin"
-            style="color: #b71c1c; margin-top: 0; margin-bottom: 12px;">
-          Security Bulletin: Critical Vulnerability Patched
-        </h2>
-        <p class="lead"
-           style="color: #d9534f; margin-top:0; margin-bottom: 10px;">
-					<strong>[2026-09-07]</strong>
-          A critical security vulnerability was discovered by Carlson-JLQ recent releases that allows remote code execution with specially formed titles when using <b>exec</b> plugin. Read exec plugin documentation after upgrading.
-        <p class="lead"
-           style="color: #d9534f; margin-top:0; margin-bottom: 10px;">
-          <strong>[2026-08-24]</strong>
-          A critical security vulnerability was discovered by shmulc8 in recent releases that allows remote code execution with specially crafted archives when using <b>decompress</b> plugin.
-        </p>
-        <p style="margin-top:0; margin-bottom: 8px;">
-          <strong>Action Required:</strong>
-          All users are strongly advised to upgrade to the latest version <b>immediately</b>.
-          Please see the
-          <a class="is-internal-link is-valid-page"
-             href="/Upgrade">Upgrade</a>
-          page for instructions.
-        </p>
-        <p style="margin-top:0; margin-bottom: 8px;">
-          Both issues are addressed in FlexGet version 3.20.13
-        </p>
-        <p style="margin-top:0; margin-bottom:0;">
-          If you have questions or require support, please visit our
-          <a class="is-external-link"
-             href="https://github.com/Flexget/Flexget/discussions">Forums</a>
-          or join our
-          <a class="is-internal-link is-valid-page"
-             href="/Chat">Chat</a>.
-        </p>
+  <div style="width: 100%; max-width: 860px; margin: 0 auto; background: #ffffff; color: #333333; border: 1px solid #dddddd; border-top: 4px solid #b71c1c; border-radius: 8px; overflow: hidden; text-align: left;">
+
+    <!-- Header: what to do, readable without the details below -->
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 18px 24px; border-bottom: 1px solid #eeeeee;">
+      <div style="flex: 1 1 380px;">
+        <div style="font-size: 22px; font-weight: 600; line-height: 1.3; color: #b71c1c;">
+          <i class="mdi mdi-shield-alert" style="color: #b71c1c;"></i>
+          Security update: upgrade to 3.23.0
+        </div>
+        <div style="margin-top: 4px; font-size: 15px; line-height: 1.5;">
+          Older versions have vulnerabilities that allow remote code execution. All users should upgrade immediately.
+        </div>
       </div>
+      <a href="/Upgrade"
+         style="flex: 0 0 auto; padding: 10px 20px; background: #ffffff; color: #b71c1c; border: 1px solid #b71c1c; border-radius: 4px; font-weight: 600; text-decoration: none;">How to upgrade</a>
+    </div>
+
+    <!-- One block per vulnerability, newest first -->
+    <div style="padding: 16px 24px; border-bottom: 1px solid #eeeeee;">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;">
+        <strong style="flex: 1 1 320px; font-size: 16px;">Crafted file names and titles can run commands</strong>
+        <span style="font-size: 13px; color: #1b5e20; background: #e8f5e9; border-radius: 4px; padding: 2px 8px;">Fixed in 3.23.0</span>
+      </div>
+      <div style="margin-top: 4px; font-size: 15px; line-height: 1.5;">
+        Tasks that use <b>move</b>, <b>copy</b> or <b>symlink</b> without the <b>rename</b> option are the most exposed. Other configurations are affected as well.
+      </div>
+      <div style="margin-top: 4px; font-size: 13px; color: #666666;">
+        2026-12-27, high severity. Reported by Haobo Huang and Rongen Wang, NitroHex Security LLC.
+      </div>
+    </div>
+
+    <div style="padding: 16px 24px; border-bottom: 1px solid #eeeeee;">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;">
+        <strong style="flex: 1 1 320px; font-size: 16px;">Crafted titles can run commands through the exec plugin</strong>
+        <span style="font-size: 13px; color: #1b5e20; background: #e8f5e9; border-radius: 4px; padding: 2px 8px;">Fixed in 3.20.13</span>
+      </div>
+      <div style="margin-top: 4px; font-size: 15px; line-height: 1.5;">
+        If you use <b>exec</b>, read the plugin documentation after upgrading.
+      </div>
+      <div style="margin-top: 4px; font-size: 13px; color: #666666;">
+        2026-09-07, critical. Reported by Carlson-JLQ.
+      </div>
+    </div>
+
+    <div style="padding: 16px 24px; border-bottom: 1px solid #eeeeee;">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;">
+        <strong style="flex: 1 1 320px; font-size: 16px;">Crafted archives can run commands through the decompress plugin</strong>
+        <span style="font-size: 13px; color: #1b5e20; background: #e8f5e9; border-radius: 4px; padding: 2px 8px;">Fixed in 3.20.13</span>
+      </div>
+      <div style="margin-top: 4px; font-size: 13px; color: #666666;">
+        2026-08-24, critical. Reported by shmulc8.
+      </div>
+    </div>
+
+    <div style="padding: 12px 24px; background: #fafafa; font-size: 14px;">
+      Questions? Ask in the
+      <a href="https://github.com/Flexget/Flexget/discussions">Forums</a>
+      or <a href="/Chat">Chat</a>.
     </div>
   </div>
 </section>
+
 
 
 <section class="about header-main row" id="about">
