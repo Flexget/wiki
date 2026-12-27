@@ -11,9 +11,10 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---a3164d5e0feae2ad6322664a55a42fb1d647a5e7--->
+<!---442cf71f20ecef3d60a468dd41018c1f56802673--->
 
-## 3.22.26.dev (unreleased)
+## 3.23.0.dev (unreleased)
+
 
 <!---7949636ec9bcae07000b35ef6efe1f51cbe33fa7--->
 
