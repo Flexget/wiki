@@ -18,6 +18,36 @@ This page contains information about configuration file format changes, as well 
 
 Starting from version 2.0.0 we are using semantic versioning, in the form that any increase in the second digit means that configuration is not necessarily backwards compatible and may need to be updated. Therefore this page is generally only updated after each 2.x.0 release.
 
+### **3.23.0** - 2026-12-27
+
+#### [move](/Plugins/move), [copy](/Plugins/copy) and [symlink](/Plugins/symlink)
+
+File names are no longer rendered as templates, unless they come from the `rename` option. If the `filename` field of an entry contains a template which you relied on these plugins to render, use `rename` instead:
+
+```yaml
+move:
+  to: /movies/
+  rename: '{{ movie_name }}{{ location | pathext }}'
+```
+
+Fields made with the `set` plugin (e.g. `set: {filename: '{{ title }}.mkv'}`) work as before, since `set` renders them itself. Destination paths (`to`, `move_to`, `copy_to`, `link_to`) are also still rendered.
+
+#### Jinja templates
+
+Templates, including `if` conditions and `sort_by` expressions, are now run in a restricted (sandboxed) environment. Most configs are not affected, but the following no longer work:
+
+- Methods of path objects (such as `location`) which read file contents, list directories or change files, e.g. `read_text()`, `iterdir()`, `glob()`, `unlink()`, `rename()` and `mkdir()`. Path operations like `name`, `parent` and `with_suffix()` still work, and so do `absolute()`, `exists()`, `expanduser()`, `is_dir()`, `is_file()`, `is_symlink()`, `resolve()` and `stat()`. Any other method which accesses the file system is blocked, e.g. `owner()`.
+- Python internals and private attributes, i.e. names starting with an underscore, such as `title.__class__` or `title.__len__()`. Use Jinja filters instead, e.g. `title | length`.
+- `range()` with more than 100000 items.
+
+Using these normally fails with a `SecurityError` (`OverflowError` for `range()`) in the error message.
+
+The `url` (with `increment`) and `dump` options of the [html](/Plugins/html) plugin are restricted in the same way.
+
+#### Dependencies
+
+Jinja2 3.1.6 or newer is now required.
+
 ### **3.22.0** - 2026-10-08
 
 #### [convert_magnet](/Plugins/convert_magnet)
