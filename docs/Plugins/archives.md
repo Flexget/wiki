@@ -1,13 +1,16 @@
 ---
 title: archives
+extra: rarfile
+library: rarfile
 ---
 
 # archives
 
 Accepts entries that are valid Zip or RAR archives; reject entries that are not. This is particularly useful when notifying after extracting a multipart RAR.
 
-This plugin requires the rarfile Python module and unrar command line utility to handle RAR
-archives.
+## Requirements
+
+These are only needed for RAR archives. In addition to the extra, you need the unrar command line utility.
 
 ## Plugin Settings
 

@@ -149,7 +149,7 @@ The `accessed`, `modified`, and `created` entry fields have been named to `atime
 
 ### **3.15.0** - 2025-02-08
 
-#### [cfscraper](Plugins/cfscraper.md)
+#### `cfscraper`
 
 The `cloudscraper` dependency was previously deprecated (and broken), so the `cfscraper` plugin has now been removed. If you still have it in your config, it will need to be removed.
 
@@ -426,16 +426,16 @@ In addition, single mode will now ignore existing subtitles if the languages do 
     -   [`email`](Plugins/Notifiers/email.md)
     -   [`join`](Plugins/Notifiers/join.md)
     -   [`toast`](Plugins/Notifiers/toast.md) (previously `notify_osd`)
-    -   [`notifymyandroid`](Plugins/Notifiers/notifymyandroid.md)
+    -   `notifymyandroid`
     -   [`prowl`](Plugins/Notifiers/prowl.md)
-    -   [`pushalot`](Plugins/Notifiers/pushalot.md)
+    -   `pushalot`
     -   [`pushbullet`](Plugins/Notifiers/pushbullet.md)
     -   [`pushover`](Plugins/Notifiers/pushover.md)
-    -   [`rapidpush`](Plugins/Notifiers/rapidpush.md)
+    -   `rapidpush`
     -   [`slack`](Plugins/Notifiers/slack.md)
     -   [`sms_ru`](Plugins/Notifiers/sms_ru.md)
     -   [`telegram`](Plugins/Notifiers/telegram.md)
-    -   [`xmpp`](Plugins/Notifiers/xmpp.md)
+    -   `xmpp`
 
 -   Examples of new notifier config:
 
@@ -497,8 +497,8 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 **The below information is kept for reference, but the notification system was changed again in 2.9.0!**
 
 -   Notifier changes, following the feedback from 2.7.0:
-    -   Created [notify_entries](Plugins/Notifiers/notify_entries.md) and [notify_task](Plugins/Notifiers/notify_task.md) and deprecated `notify` plugin.
-    -   Changed `notify_crash` to [notify_abort](Plugins/Notifiers/notify_abort.md).
+    -   Created `notify_entries` and `notify_task` and deprecated `notify` plugin.
+    -   Changed `notify_crash` to `notify_abort`.
     -   Tweaked `file_templates`usage slightly.
     -   Added [templates](/CLI/templates) CLI action to get a list of available file templates.
 
@@ -620,7 +620,7 @@ As an effort to provide more consistent configuration and better user experience
 *   `emit_uoccin`:
     *   changed to `from_uoccin`
 *   `dynamic_imdb`:
-    *   changed to [from_imdb](Plugins/from_imdb.md)
+    *   changed to `from_imdb`
 *   `trakt_add`, `trakt_remove`:
     *   removed and replaced with [`list_add`](Plugins/List/list_add.md), [`list_remove`](Plugins/List/list_remove.md) and [`trakt_list`](Plugins/List/trakt_list.md)
 
@@ -692,7 +692,7 @@ Deluge 1.1 support has been removed from the deluge plugin.
 
 ### 1.2.446 -- 2016.02.02
 
-The markdown option in the [Telegram plugin](Plugins/send_telegram.md) was changed from `use_markdown` to `parse_mode` and it now accept either `markdown` or `html`. Update your configurations accordingly. [Telegram API page for more details](https://core.telegram.org/bots/api#formatting-options). Also, the minimal required version of `python-telegram-bot` is `3.2.0`. Upgrade using `pip install python-telegram-bot --upgrade`.
+The markdown option in the [Telegram plugin](Plugins/Notifiers/telegram.md) was changed from `use_markdown` to `parse_mode` and it now accept either `markdown` or `html`. Update your configurations accordingly. [Telegram API page for more details](https://core.telegram.org/bots/api#formatting-options). Also, the minimal required version of `python-telegram-bot` is `3.2.0`. Upgrade using `pip install python-telegram-bot --upgrade`.
 
 ### ?? -- 2015.12.29
 
@@ -726,9 +726,9 @@ They no longer require `password` and so this option should be deleted from your
 Affected Plugins:
 
 -   [trakt_list](Plugins/List/trakt_list.md)
--   [trakt_emit](Plugins/trakt_emit.md)
--   [trakt_add](Plugins/trakt_add.md)
--   [trakt_remove](Plugins/trakt_remove.md)
+-   `trakt_emit`
+-   `trakt_add`
+-   `trakt_remove`
 -   [trakt_lookup](Plugins/trakt_lookup.md)
 
 **trakt_collected_lookup / trakt_watched_lookup**

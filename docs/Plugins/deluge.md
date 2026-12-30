@@ -1,6 +1,8 @@
 ---
 title: deluge
 tags: [dependencies]
+extra: deluge
+library: deluge-client
 ---
 
 # Deluge
@@ -12,13 +14,7 @@ Manages torrents within the [deluge](http://deluge-torrent.org) bittorrent clien
 *   This will not work if you are running deluge in classic mode. You must switch to running the daemon separately.
 *   If you are running `deluged` as a different user, on a different box, or with a non-default config directory (something other than ~/.config/deluge), you will need to specify the username and password options that you have set up in your Deluge [auth](http://dev.deluge-torrent.org/wiki/UserGuide/Authentication) file.
 
-## Prerequisites
-
--   The `deluge` extra provided by FlexGet is installed.
-
-    ```
-    pip install flexget[deluge]
-    ```
+## Requirements
 
 -   The version of Deluge is 1.3 or 2.0.
 

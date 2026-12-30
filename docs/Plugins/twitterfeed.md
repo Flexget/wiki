@@ -1,10 +1,13 @@
 ---
 title: twitterfeed
+library: python-twitter
 ---
 
 # twitterfeed
 
 Creates [entries](/Entry) from a twitter account by looking at urls in tweets. 
+
+## Requirements
 
 ### Example
 

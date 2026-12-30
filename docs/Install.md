@@ -119,17 +119,17 @@ You can run this at any time to change the extras of an existing installation. L
 | Extra | Needed by |
 | --- | --- |
 | `boto3` | [sns](Plugins/sns.md) |
-| `deluge` | [deluge](Plugins/deluge.md) |
-| `ftp` | [ftp_list](Plugins/ftp_list.md), [ftp_download](Plugins/ftp_download.md) |
+| `deluge` | [deluge](Plugins/deluge.md), [from_deluge](Plugins/from_deluge.md) |
+| `ftp` | [ftp_list](Plugins/ftp_list.md) |
 | `libtorrent` | [convert_magnet](Plugins/convert_magnet.md) |
 | `matrix` | [matrix](Plugins/Notifiers/matrix.md) |
 | `plexapi` | [plex_watchlist](Plugins/List/plex_watchlist.md) |
-| `qbittorrent` | [qbittorrent](Plugins/qbittorrent.md) |
-| `rarfile` | [decompress](Plugins/decompress.md) |
-| `sftp` | [sftp_list](Plugins/sftp_list.md), [sftp_download](Plugins/sftp_download.md), [sftp_upload](Plugins/sftp_upload.md) |
-| `subliminal` | [subliminal](Plugins/subliminal.md) |
+| `qbittorrent` | [from_qbittorrent](Plugins/from_qbittorrent.md) |
+| `rarfile` | [decompress](Plugins/decompress.md) and [archives](Plugins/archives.md), for RAR archives |
+| `sftp` | [sftp_list](Plugins/sftp_list.md), [sftp_download](Plugins/sftp_download.md), [sftp_upload](Plugins/sftp_upload.md), [free_space](Plugins/free_space.md) for remote servers |
+| `subliminal` | [subliminal](Plugins/subliminal.md), [check_subtitles](Plugins/check_subtitles.md), [subtitle_list](Plugins/List/subtitle_list.md) |
 | `telegram` | [telegram](Plugins/Notifiers/telegram.md) |
-| `transmission` | [transmission](Plugins/transmission.md) |
+| `transmission` | [transmission](Plugins/transmission.md), [from_transmission](Plugins/from_transmission.md) |
 | `all` | Everything above |
 
 If a plugin page tells you to `pip install` some other package, add it with `--with`:

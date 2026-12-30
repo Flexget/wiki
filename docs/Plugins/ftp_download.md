@@ -17,14 +17,6 @@ ftp_download:
   ftp_tmp_path: /home/dl/tv
 ```
 
-## Prerequisites
-
--   The `ftp` extra provided by FlexGet is installed.
-
-    ```
-    pip install flexget[ftp]
-    ```
-
 ## Options
 
 All options available are optional.

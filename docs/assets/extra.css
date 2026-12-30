@@ -249,6 +249,61 @@
   display: none !important;
 }
 
+/* --- Plugin pages: extra dependencies --- */
+
+.fg-deps {
+  background-color: var(--fg-surface);
+  border: 1px solid var(--fg-line);
+  border-radius: 0.4rem;
+  margin: 1rem 0 1.6rem;
+  overflow: hidden;
+}
+
+.md-typeset .fg-deps-head p {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.6rem;
+  margin: 0;
+  padding: 0.7rem 1rem 0.3rem;
+}
+
+.fg-deps-head br {
+  display: none;
+}
+
+.fg-deps-head svg {
+  color: var(--fg-orange);
+}
+
+.fg-deps-head a {
+  font-family: var(--md-code-font-family);
+  font-size: 0.68rem;
+  margin-left: auto;
+}
+
+.md-typeset .fg-deps .tabbed-set {
+  margin: 0;
+  padding: 0 1rem;
+}
+
+.md-typeset .fg-deps .tabbed-block > p {
+  font-size: 0.72rem;
+}
+
+.md-typeset .fg-deps pre > code {
+  background-color: var(--md-default-bg-color);
+  border: 1px solid var(--fg-line);
+}
+
+.md-typeset .fg-deps-foot {
+  border-top: 1px solid var(--fg-line);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.68rem;
+  margin: 0;
+  padding: 0.6rem 1rem;
+}
+
 /* --- Front page: hero --- */
 
 /* The dark band is as wide as the window, the content stays in the page grid */

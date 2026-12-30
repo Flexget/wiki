@@ -291,6 +291,56 @@ plugins:
         PitFalls.md: Configuration/YAML.md
         PluginError.md: Developers/Plugin.md
         Plugins/anime_relations.md: Plugins.md
+        Plugins/filmweb_watchlist.md: Plugins.md
+        Plugins/from_imdb.md: Plugins/List/imdb_list.md
+        Plugins/periscope.md: Plugins/subliminal.md
+        Plugins/Notifiers/xmpp.md: Plugins/Notifiers.md
+        Plugins/rottentomatoes.md: Plugins.md
+        Plugins/rottentomatoes_list.md: Plugins.md
+        Plugins/rottentomatoes_lookup.md: Plugins.md
+        Plugins/sceper.md: Plugins.md
+        Plugins/rlslog.md: Plugins.md
+        Plugins/apple_trailers.md: Plugins.md
+        Plugins/npo_watchlist.md: Plugins.md
+        Plugins/Notifiers/notifymyandroid.md: Plugins/Notifiers.md
+        Plugins/Notifiers/pushalot.md: Plugins/Notifiers.md
+        Plugins/Notifiers/rapidpush.md: Plugins/Notifiers.md
+        Plugins/PyroScope.md: Plugins/rtorrent.md
+        Plugins/app_deluge_find.md: Plugins/deluge.md
+        Plugins/List/list_accept.md: Plugins/List/list_match.md
+        Plugins/Notifiers/notify_abort.md: Plugins/notify.md
+        Plugins/Notifiers/notify_entries.md: Plugins/notify.md
+        Plugins/Notifiers/notify_task.md: Plugins/notify.md
+        Plugins/cfscraper.md: UpgradeActions.md
+        Plugins/couchpotato.md: Plugins/couchpotato_list.md
+        Plugins/emit_digest.md: Plugins/from_digest.md
+        Plugins/emit_series.md: Plugins/next_series_episodes.md
+        Plugins/find.md: Plugins/filesystem.md
+        Plugins/format_field.md: Plugins/set.md
+        Plugins/imdb_queue.md: Plugins/List/movie_list.md
+        Plugins/imdb_rated.md: Plugins/List/imdb_list.md
+        Plugins/imdb_required.md: Plugins/require_field.md
+        Plugins/input_imdb_queue.md: Plugins/List/movie_list.md
+        Plugins/listdir.md: Plugins/filesystem.md
+        Plugins/path_select.md: Plugins/path_by_space.md
+        Plugins/queue_movies.md: Plugins/List/movie_list.md
+        Plugins/rmz.md: URLRewriters.md
+        Plugins/secrets.md: Plugins/variables.md
+        Plugins/send_telegram.md: Plugins/Notifiers/telegram.md
+        Plugins/smart_imdb.md: Plugins.md
+        Plugins/sonarr.md: Plugins/List/sonarr_list.md
+        Plugins/sonarr_emit.md: Plugins/next_sonarr_episodes.md
+        Plugins/statistics.md: Plugins.md
+        Plugins/thetvdb_add.md: Plugins/List/thetvdb_list.md
+        Plugins/thetvdb_favorites.md: Plugins/List/thetvdb_list.md
+        Plugins/thetvdb_remove.md: Plugins/List/thetvdb_list.md
+        Plugins/trakt_add.md: Plugins/List/trakt_list.md
+        Plugins/trakt_emit.md: Plugins/next_trakt_episodes.md
+        Plugins/trakt_remove.md: Plugins/List/trakt_list.md
+        Plugins/transmission_files.md: Plugins/from_transmission.md
+        Plugins/transmissionrpc.md: Plugins/transmission.md
+        Plugins/tvt.md: Plugins.md
+        Plugins/whatcd.md: Plugins.md
         Plugins/Searches.md: Searches.md
         Plugins/horriblesubs.md: Searches.md
         Searches/1337x.md: Searches.md

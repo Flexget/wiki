@@ -1,11 +1,14 @@
 ---
 title: mqtt
+library: paho-mqtt
 ---
 
 # [Notifiers](../Notifiers.md) > mqtt
 
 !!! success ""
     MQTT is a part of the [notifier](../Notifiers.md) plugin system.
+
+## Requirements
 
 ## Configuration
 

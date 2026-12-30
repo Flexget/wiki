@@ -10,18 +10,10 @@ These are plugins that are made by third parties, not common, actively maintaine
 
 To add your plugin to this list, open a pull request in the [documentation repository](https://github.com/Flexget/wiki):
 
-1. Create the page `docs/Plugins/my_plugin_name.md`. Use the name of your plugin in the configuration as the file name. You can use [`app_deluge_find`](app_deluge_find.md) as an example.
+1. Create the page `docs/Plugins/my_plugin_name.md`. Use the name of your plugin in the configuration as the file name.
 2. Explain what the plugin does, how to install it, and what its options are. Include an example configuration.
 3. Link to the plugin's source code, and to the place where users can report problems with it.
-4. Add a row to the table below.
-
-### Third-Party Plugins
-
-Each page has a download link and installation instructions.
-
-| **Name** | **Description** |
-| --- | --- |
-| [`app_deluge_find`](app_deluge_find.md) | Plugin specifically for macOS which provides compatibility with Deluge.app (instead of requiring installation of the deluge package). |
+4. Add a "Third-Party Plugins" section below with a link to the page.
 
 ### FlexGet Extras Package
 

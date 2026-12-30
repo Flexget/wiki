@@ -1,18 +1,14 @@
 ---
 title: transmission
+extra: transmission
+library: transmission-rpc
 ---
 
 # Transmission
 
 Manages torrents within the [Transmission](https://transmissionbt.com) bittorrent client. Mainly used to add new torrents to transmission, but can also be used to pause/resume/remove torrents already loaded in transmission. Supports magnet links.
 
-## Requisites
-
-Install the `transmission` extra provided by FlexGet.
-
-```bash
-pip install flexget[transmission]
-```
+## Requirements
 
 ## Usage
 

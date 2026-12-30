@@ -1,5 +1,7 @@
 ---
 title: subtitle_list
+extra: subliminal
+library: subliminal
 ---
 
 # Subtitle list
@@ -7,19 +9,16 @@ title: subtitle_list
 !!! success ""
     This is part of [managed list](../List.md) plugin system.
 
-!!! info ""
-    This plugin requires the <a href="http://subliminal.readthedocs.io/">subliminal</a> Python library, version 2.0 or newer. To install it, run the following command:
-
-    ```cmd
-    pip install subliminal>=2.0
-    ```
-
 The main purpose of this plugin is to keep track of local video files that are in need of subtitles. While it allows directories (if specified in config), it's a bit finicky. If you experience any issues, be it unexpected behaviour or bugs, report it on our Github page (http://github.com/Flexget/Flexget).
 
 **Notes:** 
 
 *   This plugin should be used together with [subliminal](../subliminal.md) plugin.
 *   When outputting a directory from the list, it will attempt to search for video files with the specified recursion depth (default 1 ie. no recursion) and add them to the list. If it finds any video files it will delete the dir from the list. Thus it's your own responsibility to make sure that *all* or *none* of the files are present when a task with [list_match](list_match.md) is executed.
+
+## Requirements
+
+Without the extra, `check_subtitles` can't detect the subtitles you already have.
 
 ## Plugin Settings
 
@@ -29,7 +28,7 @@ Currently the following settings are supported:
 | --- | --- |
 | **list** | User specified name of the list eg. "ru subtitles" |
 | **languages** | A list of IETF language codes eg. 'en', 'ru' (a complete list: http://data.okfn.org/data/core/language-codes#resource-language-codes) |
-| **check_subtitles** | Check for existing subtitles be it internal or external (requires subliminal >=2.0rc1). |
+| **check_subtitles** | Check for existing subtitles be it internal or external. |
 | **remove_after** | The interval after which the file should be removed from the list -- format: [n][minute&#124;hours&#124;days&#124;months] eg. "7 days". |
 | **path** | The path to save in the list. Can either be a relative or full path. Supports jinja replacement. If it's not set, it will attempt to use the entry's location field. See below for example usage. |
 | **allow_dir** | Whether to allow the path to be a directory when adding to the list. |

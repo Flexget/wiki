@@ -1,18 +1,14 @@
 ---
 title: ftp_list
+extra: ftp
+library: ftputil
 ---
 
 ## FTP List
 
 Generate entries from a remote FTP server. Entries can be downloaded via [ftp_download](ftp_download.md) plugin or by passing it to other output plugins. See examples for details.
 
-### Prerequisites
-
--   The `ftp` extra provided by FlexGet is installed.
-
-    ```
-    pip install flexget[ftp]
-    ```
+### Requirements
 
 ### Plugin Settings
 

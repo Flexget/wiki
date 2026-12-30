@@ -14,11 +14,15 @@ In this sample `config.yml` we configure the plugin to look for config variables
 variables: variables.yml
 templates:
   tell_me:
-    notify_xmpp:
-      sender: '{? xmpp.usr ?}'
-      password: '{? xmpp.pwd ?}'
-      recipient: some@recipient.xyz
-      title: 'something new: {{ title }}'
+    notify:
+      entries:
+        via:
+          - email:
+              from: '{? mail.usr ?}'
+              to: some@recipient.xyz
+              smtp_host: smtp.example.com
+              smtp_username: '{? mail.usr ?}'
+              smtp_password: '{? mail.pwd ?}'
 tasks:
   test:
     template:
@@ -33,7 +37,7 @@ tasks:
 And this is the `variables.yml` content:
 
 ```yaml
-xmpp:
+mail:
   usr: xxx@yyy.zzz
   pwd: mypassword
 a_long:
@@ -50,11 +54,15 @@ So this will be the resulting `config.yml` before executing tasks:
 variables: variables.yml
 templates:
   tell_me:
-    notify_xmpp:
-      sender: 'xxx@yyy.zzz'
-      password: 'mypassword'
-      recipient: some@recipient.xyz
-      title: 'something new: {{ title }}'
+    notify:
+      entries:
+        via:
+          - email:
+              from: 'xxx@yyy.zzz'
+              to: some@recipient.xyz
+              smtp_host: smtp.example.com
+              smtp_username: 'xxx@yyy.zzz'
+              smtp_password: 'mypassword'
 tasks:
   test:
     template:

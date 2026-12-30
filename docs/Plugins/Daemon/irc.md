@@ -1,5 +1,6 @@
 ---
 title: irc
+library: irc_bot
 ---
 
 # [Daemon](/Daemon) > IRC
@@ -10,15 +11,9 @@ The benefit to this plugin over regular search plugins that utilize API/scraping
 
 You can always get the current status of the IRC plugin, as well as restart and stop it, via the [command line](/CLI/irc).
 
-### Prerequisites
+### Requirements
 
-*   **Install `irc_bot`**.
-
-This plugin requires you to install [the `irc_bot` Python module](https://github.com/cvium/irc_bot) separately. To install, run:
-
-```bash
-$ pip install irc_bot
-```
+*   Python 3.11, because `irc_bot` doesn't work with newer versions. Add `--python 3.11` to the uv command, or create the virtual environment with Python 3.11.
 
 *   Run FlexGet in `daemon` mode. This means you may want to migrate your cron jobs to use the [scheduler plugin](scheduler.md) instead.
 

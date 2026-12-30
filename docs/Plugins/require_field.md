@@ -8,7 +8,7 @@ This plugin will reject any [entries](/Entry) that do not have the specified [fi
 
 **Example:**
 
-This example does the same thing as the [imdb_required](imdb_required.md) plugin. (As long as [imdb_lookup](imdb_lookup.md) is also enabled on the task.)
+This example rejects entries without an IMDB id. Enable [imdb_lookup](imdb_lookup.md) on the task to look up the ids.
 
 ```
 require_field: imdb_id

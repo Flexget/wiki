@@ -1,16 +1,13 @@
 ---
 title: formlogin
+library: mechanicalsoup
 ---
 
 # Form Login
 
 Log in to a site using a webform
 
-This plugin requires the mechanicalsoup library. To install it, run:
-
-```cmd
-$ pip install mechanicalsoup
-```
+## Requirements
 
 ### Example
 

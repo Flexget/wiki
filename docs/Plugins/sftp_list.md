@@ -1,19 +1,15 @@
 ---
 title: sftp_list
 tags: [dependencies]
+extra: sftp
+library: pysftp
 ---
 
 # SFTP List
 
-Generate entries from SFTP to download with [sftp_download](sftp_download.md). This plugin requires the pysftp Python module and its dependencies.
+Generate entries from SFTP to download with [sftp_download](sftp_download.md).
 
-## Prerequisites
-
--   The `sftp` extra provided by FlexGet is installed.
-
-    ```
-    pip install flexget[sftp]
-    ```
+## Requirements
 
 **NOTE:** If experiencing issues with connections, you may need to [downgrade](https://github.com/Yenthe666/auto_backup/issues/47) pysftp to 0.2.8 (if using 0.2.9).
 

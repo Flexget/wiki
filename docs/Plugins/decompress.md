@@ -1,19 +1,17 @@
 ---
 title: decompress
 tags: [dependencies]
+extra: rarfile
+library: rarfile
 ---
 
 # Decompress
 
-This plugin requires the rarfile Python module and unrar command line utility to extract RAR archives. To install the Python module run:
-
-```cmd
-pip install flexget[rarfile]
-```
-
 Extracts files from Zip or RAR archives. By default this plugin will extract to the same directory as the source archive, preserving directory structure from the archive.
 
-The unrar utility can be installed using your package manager of choice (e.g. apt, macports) or can be downloaded directly from [RARLab](http://www.rarlab.com/rar_add.htm).
+## Requirements
+
+These are only needed for RAR archives. In addition to the extra, you need the unrar command line utility. It can be installed using your package manager of choice (e.g. apt, macports) or can be downloaded directly from [RARLab](http://www.rarlab.com/rar_add.htm).
 
 ## Options
 

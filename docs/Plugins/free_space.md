@@ -1,10 +1,18 @@
 ---
 title: free_space
+extra: sftp
+library: paramiko
 ---
 
 # Free Space
 
 This plugin will abort a task if free space on a given drive is getting low.
+
+## Requirements
+
+The extra is only needed for checking a remote server.
+
+## Options
 
 | **Option** |     **Values** | **Description** |
 | --- | ------- | --- |

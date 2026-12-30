@@ -1,23 +1,15 @@
 ---
 title: from_transmission
 tags: [dependencies]
+extra: transmission
+library: transmission-rpc
 ---
 
 # From Transmission
 
 This plugin creates an entry for each item you have loaded in transmission.
 
-!!! warning ""
-    This plugin requires the `transmission-rpc` library. 
-    Newer versions of FlexGet require `transmission-rpc` 4.1.4 or greater.
-
-To install it, run:
-
-```cmd
-pip install transmission-rpc
-```
-
-You may be required to upgrade transmission-rpc after upgrading transmission, for that just add `--upgrade` to the previous command.
+## Requirements
 
 ## Options
 

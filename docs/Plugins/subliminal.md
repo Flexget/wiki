@@ -1,19 +1,15 @@
 ---
 title: subliminal
 tags: [dependencies]
+extra: subliminal
+library: subliminal
 ---
 
 # Subliminal
 
-## Prerequisites
-
--   The `subliminal` extra provided by FlexGet is installed.
-
-    ```
-    pip install flexget[subliminal]
-    ```
-
 Download subtitles for entries referring to existing video files. 
+
+## Requirements
 
 ### Options
 
@@ -70,5 +66,4 @@ Omitting `providers` means all available providers will be used, which includes 
 ### Related
 
 -   Consider making use of the [`variables` plugin](variables.md) to store the usernames and passwords outside of the main configuration file.
--   [periscope plugin](periscope.md)
 -   Works well together with the [`filesystem` plugin](filesystem.md)

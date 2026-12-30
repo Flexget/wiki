@@ -76,21 +76,15 @@ Input plugins designed to retrieve data from 3rd party web-sites, such as IMDB, 
 | --- | --- |
 | [anidb_list](Plugins/anidb_list.md) | Create entries from your AniDB wishlist. |
 | [anilist](Plugins/anilist.md) | Create entries from your AniList watchlist. |
-| [apple_trailers](Plugins/apple_trailers.md) | Get movie trailers from Apple.com |
 | [betaseries_list](Plugins/betaseries_list.md) | Use series you follow on www.betaseries.com as an input |
 | [eztv](Plugins/eztv.md) | Use latest entries from EZTV |
-| [from_imdb](Plugins/from_imdb.md) | Produce entries based on an IMDB person, company or character  |
 | [kitsu](Plugins/kitsu.md) | Produce Entries based on your  [Kitsu.io](http://kitsu.io) libraries. |
 | [imdb_list](Plugins/List/imdb_list.md) | Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed List](Plugins/List.md).<br> **Note:** This plugin does not currently work, look into [`imdb_watchlist`](Plugins/imdb_watchlist.md) |
-| [filmweb_watchlist](Plugins/filmweb_watchlist.md) | Use your Filmweb watchlist as an input
 | [imdb_watchlist](Plugins/imdb_watchlist.md) |Use you IMDB watchlist as an input|
 | [letterboxd](Plugins/letterboxd.md) | Create entries for movies on any public [Letterboxd](http://letterboxd.com) list |
 | [my_anime_list](Plugins/my_anime_list.md) | Create entries from MyAnimeList animelist. |
 | [myepisodes_list](Plugins/myepisodes_list.md) | Create entries from the shows in your myepisodes.com account. |
-| [npo_watchlist](Plugins/npo_watchlist.md) | Create entries for the shows and episodes in your npo.nl account (Dutch public television). |
 | [pogcal](Plugins/pogcal.md) | Produce entries for shows marked on your [pogdesign calendar](http://www.pogdesign.co.uk/cat/). |
-| [rottentomatoes_list](Plugins/rottentomatoes_list.md) | Use movies from [Rotten Tomatoes](http://www.rottentomatoes.com) lists. |
-| [sceper](Plugins/sceper.md) | Parse [http://sceper.ws](http://sceper.ws). |
 | [thetvdb_list ](Plugins/List/thetvdb_list.md) | Produce an entry for all shows you have marked as favorites at http://thetvdb.com. [Managed List](Plugins/List.md) |
 | [next_trakt_episodes](Plugins/next_trakt_episodes.md) | Create entries for the latest or the next episode to watch or collect by your trakt.tv activity. |
 | [trakt_list](Plugins/List/trakt_list.md) | Create entries from one of your trakt.tv lists. [Managed List](Plugins/List.md) |
@@ -213,7 +207,6 @@ Filters based on data retrieved from 3rd party sites
 | **Keyword** | **Description** |
 | --- | --- |
 | [imdb](Plugins/imdb.md) | Accept movie entries based on imdb details. |
-| [rottentomatoes](Plugins/rottentomatoes.md) | Accept movie entries based on Rotten Tomatoes details. |
 
 ## Output
 
@@ -228,7 +221,6 @@ Send accepted entries to 3rd party software, usually downloaders.
 | [aria2](Plugins/aria2.md) | Pass URIs to be downloaded to the aria2 downloader. |
 | [deluge](Plugins/deluge.md) | Pass torrents directly to deluge bittorrent client, supporting magnet links. |
 | [nzbget](Plugins/nzbget.md) | Download nzbs with nzbget. |
-| [periscope](Plugins/periscope.md) | Download subtitles with Periscope. |
 | [pyload](Plugins/pyload.md) | http://pyload.net/. |
 | [qbittorrent](Plugins/qbittorrent.md) | Pass torrents directly to the qBittorrent client, supporting magnet links. |
 | [rtorrent](Plugins/rtorrent.md) | Pass torrents directly to rtorrent |
@@ -257,20 +249,16 @@ Send accepted entries to notification services. More details [here](Plugins/Noti
 | [email](Plugins/Notifiers/email.md) | Send an email message |
 | [gotify](Plugins/Notifiers/gotify.md) | Send a [Gotify](https://gotify.net) notification |
 | [join](Plugins/Notifiers/join.md) | Send a [Join](https://joaoapps.com/join/) notification |
-| [notifymyandroid](Plugins/Notifiers/notifymyandroid.md) | Send a [NMA](http://www.notifymyandroid.com/) notification |
 | [mqtt](Plugins/Notifiers/mqtt.md) | Send MQTT notification |
 | [matrix](Plugins/Notifiers/matrix.md) | Send [matrix](https://matrix.org) notification |
 | [prowl](Plugins/Notifiers/prowl.md) | Send a [Prowl](https://www.prowlapp.com/) notification |
-| [pushalot](Plugins/Notifiers/pushalot.md) | Send a [Pushalot](https://pushalot.com/) notification |
 | [pushbullet](Plugins/Notifiers/pushbullet.md) | Send a [Pushbullet](https://www.pushbullet.com/) notification |
 | [pushover](Plugins/Notifiers/pushover.md) | Send a [Pushover](https://pushover.net/apps/clone/Flexget) notification |
 | [pushsafer](Plugins/Notifiers/pushsafer.md) | Send a [Pushsafer](https://www.pushsafer.com/en/FlexGet) notification |
-| [rapidpush](Plugins/Notifiers/rapidpush.md) | Send a [Rapidpush](https://rapidpush.net/) notification |
 | [discord](Plugins/Notifiers/discord.md) | Send a [Discord](https://discordapp.com/) notification |
 | [slack](Plugins/Notifiers/slack.md) | Send a [Slack](https://slack.com/) notification |
 | [sms_ru](Plugins/Notifiers/sms_ru.md) | Send a [SMS.RU](http://sms.ru/) notification |
 | [telegram](Plugins/Notifiers/telegram.md) | Send a [Telegram](https://telegram.org/) notification |
-| [xmpp](Plugins/Notifiers/xmpp.md) | Send an [XMPP](https://xmpp.org/) notification |
 | [ms_teams](Plugins/Notifiers/ms_teams.md) | Send a [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software) notification |
 | [bark](Plugins/Notifiers/bark.md) | Send a [Bark](https://github.com/Finb/Bark/blob/master/README.en.md) notification |
 
@@ -321,7 +309,6 @@ These provide metainfo (ie. fields) to [Entry](/Entry).
 | Keyword | Description |
 | --- | --- |
 | [imdb_lookup](Plugins/imdb_lookup.md) | Enable imdb parsing for imdb fields on-demand. |
-| [rottentomatoes_lookup](Plugins/rottentomatoes_lookup.md) | Enable Rotten Tomatoes parsing for Rotten Tomatoes fields on-demand. |
 | [thetvdb_lookup](Plugins/thetvdb_lookup.md) | Fetch series information from http://thetvdb.com/ |
 | [tmdb_lookup](Plugins/tmdb_lookup.md) | Enable http://www.themoviedb.org/ parsing for tmdb fields on-demand. |
 | torrent_files | Builtin. Parse torrent files for metadata |
@@ -343,7 +330,6 @@ Perform various operations on request that are being sent and received.
 
 | **Keyword** | **Description** |
 | --- | --- |
-| [cfscraper](Plugins/cfscraper.md) | Enables cloudflare scraping in a task. |
 | [convert_magnet](Plugins/convert_magnet.md) | Converts magnet uris to torrent files using libtorrent |
 | [cookies](Plugins/cookies.md) | Use FireFox3 cookies. |
 | [domain_delay](Plugins/domain_delay.md) | Sets a minimum interval between requests to specific domains. |
@@ -385,7 +371,6 @@ Manipulate relevant data based on input.
 | [pathscrub](Plugins/pathscrub.md) | Cleans invalid characters from generated path/file names. (Used by other plugins that generate files.) |
 | [torrent_scrub](Plugins/torrent_scrub.md) | Removes non-standard keys like libtorrent resume information from downloads (which prevents the torrent from properly starting in Rtorrent). |
 | [urlrewrite](Plugins/urlrewrite.md) | User regexp for URL Rewriting. |
-| [rmz](Plugins/rmz.md)| URL rewrite plugin for rmz.cr rss feed. Filehoster links to be grabbed can be configured.
 | [rlsbb](Plugins/rlsbb.md)| URL rewrite plugin for rlsbb.ru rss feed. Filehoster links to be grabbed and comment parsing can be configured.
 
 ### FlexGet internal operations

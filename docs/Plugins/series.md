@@ -82,7 +82,7 @@ These plugins are complementary to the series plugin.
 | Name | Description |
 | --- | --- |
 | [all_series](all_series.md) | Grab all series in the task|
-| [configure_series](configure_series.md) | Automatically configures series by using another input, some examples: [thetvdb_favorites](thetvdb_favorites.md), [trakt_list](List/trakt_list.md) and [filesystem](filesystem.md).<br> With this you don't need to maintain series configuration in the configuration file.  |
+| [configure_series](configure_series.md) | Automatically configures series by using another input, some examples: [thetvdb_list](List/thetvdb_list.md), [trakt_list](List/trakt_list.md) and [filesystem](filesystem.md).<br> With this you don't need to maintain series configuration in the configuration file.  |
 | [series_premiere](series_premiere.md) | Download all premieres|
 | [next_series_episodes](next_series_episodes.md) | Emit next episodes for [discover](discover.md) |
 | [next_series_seasons](next_series_seasons.md) | Emit next seasons for [discover](discover.md) |

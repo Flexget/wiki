@@ -1,5 +1,7 @@
 ---
 title: sns
+extra: boto3
+library: boto3
 ---
 
 # SNS
@@ -10,13 +12,7 @@ This is a provides the ability for FlexGet to send notifications via [Amazon SNS
 
 SNS is a notification delivery system that can be connected to email, SMS, or other programmatic message delivery methods.
 
-## Installation Requirements
-
-In addition to FlexGet, you must install the boto3 AWS SDK using pip:
-
-```
-pip install flexget[boto3]
-```
+## Requirements
 
 ## Configuration Options
 

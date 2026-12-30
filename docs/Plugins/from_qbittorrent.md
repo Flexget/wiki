@@ -1,20 +1,15 @@
 ---
 title: from_qbittorrent
 tags: [dependencies]
+extra: qbittorrent
+library: qbittorrent-api
 ---
 
 # From QBittorrent
 
 This plugin creates an entry for each item you have loaded in qbittorrent.
 
-!!! warning ""
-    This plugin requires the `qbittorrent-api` library. 
-
-To install it, run:
-
-```cmd
-pip install qbittorrent-api
-```
+## Requirements
 
 ## Options
 

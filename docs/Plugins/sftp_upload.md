@@ -1,19 +1,15 @@
 ---
 title: sftp_upload
 tags: [dependencies]
+extra: sftp
+library: pysftp
 ---
 
 # SFTP Upload
 
 Upload files to a SFTP server. 
 
-## Prerequisites
-
--   The `sftp` extra provided by FlexGet is installed.
-
-    ```
-    pip install flexget[sftp]
-    ```
+## Requirements
 
 pysftp depends on the Pycrypto library. If you are using Windows,you may have to install it manually. Windows binaries are available [here](http://www.voidspace.org.uk/python/modules.shtml#pycrypto).
 

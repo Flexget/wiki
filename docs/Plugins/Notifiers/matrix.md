@@ -1,5 +1,7 @@
 ---
 title: Matrix
+extra: matrix
+library: matrix-nio
 ---
 
 # [Notifiers](../Notifiers.md) > Matrix
@@ -10,6 +12,8 @@ title: Matrix
 # Overview
 
 Sends messages via Matrix protocol.  Uses a simple **Access Token** authentication to send messages to a **room**.  Using an Access Token allows for encrypted messages to be used, unlike bots which only work on unencrypted rooms.
+
+## Requirements
 
 ## Config
 

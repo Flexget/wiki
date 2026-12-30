@@ -1,6 +1,8 @@
 ---
 title: telegram
 tags: [dependencies]
+extra: telegram
+library: python-telegram-bot
 ---
 
 # [Notifiers](../Notifiers.md) > Telegram
@@ -10,13 +12,9 @@ tags: [dependencies]
 
 Send a message to one or more Telegram users or groups upon accepting a download.
 
+## Requirements
+
 ## Preparations
-
--   Install the `telegram` extra provided by FlexGet.
-
-    ```bash
-    pip install flexget[telegram]
-    ```
 
 -   Create a bot & obtain a token for it (see https://core.telegram.org/bots#6-botfather).
 
