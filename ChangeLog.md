@@ -17,11 +17,11 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Fixed
 
-- torrent_files - Decode directory names which are not UTF-8- torrent_files - Decode directory names which are not UTF-8
-
-### Fixed
-
-- pathscrub - scrub Windows reserved device names- pathscrub - scrub Windows reserved device names
+- series - allow season 0 specials before begin in tracking check
+- series - keep season 0 parsed as ep so test_zeroes passes
+- series - accept specials when begin is set
+- pathscrub - scrub Windows reserved device names
+- torrent_files - Decode directory names which are not UTF-8
 
 <!---049b91b8a827078d41a36aa1f7f8cdb1bb75a2e2--->
 
@@ -78,7 +78,7 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Fixed
 
-- series - Preserve final season in custom IDs- series - Preserve final season in custom IDs
+- series - Preserve final season in custom IDs
 
 ## 3.22.17 (2026-12-04)
 
@@ -111,7 +111,7 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Fixed
 
-- torznab - Keep guid, link, comments and pubDate from feed items- torznab - Keep guid, link, comments and pubDate from feed items
+- torznab - Keep guid, link, comments and pubDate from feed items
 
 ## 3.22.11 (2026-11-08)
 
@@ -139,7 +139,8 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Fixed
 
-- trakt_lookup - Paginate trakt user data requests- trakt_lookup - guard pagination against non-list responses and add courtesy rate limit- trakt_lookup - Paginate trakt user data requests
+- trakt_lookup - guard pagination against non-list responses and add courtesy rate limit
+- trakt_lookup - Paginate trakt user data requests
 
 ## 3.22.6 (2026-10-19)
 
@@ -619,7 +620,7 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Added
 
-- qBittorrent: add option for incomplete save path- qBittorrent: add option for incomplete save path
+- qBittorrent: add option for incomplete save path
 
 ## 3.18.20 (2025-10-27)
 
@@ -725,7 +726,8 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Added
 
-- Update Slack notifier to handle two separate versions, Legacy and Block Kit- Update Slack notifier to handle two separate versions
+- Update Slack notifier to handle two separate versions, Legacy and Block Kit
+- Update Slack notifier to handle two separate versions
 
 ## 3.18.0 (2025-08-27)
 
