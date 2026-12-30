@@ -2019,7 +2019,7 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 ## 3.4.0 (2022-10-25)
 [all commits](https://github.com/Flexget/Flexget/compare/v3.3.41...v3.4.0)
 ### Changed
-- docker: make `/config` the default location to mount the config directory. See [UpgradeActions](/UpgradeActions#h-340-2022-10-25)
+- docker: make `/config` the default location to mount the config directory. See [UpgradeActions](/UpgradeActions#340-2022-10-25)
 
 
 ## 3.3.41 (2022-10-24)
@@ -2215,7 +2215,7 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 - magnetdl: Search api was severely broken
 
 ### Added
-- [Discord Notifier](https://flexget.com/Plugins/Notifiers/discord): `timestamp` support and rate-limit prevention
+- [Discord Notifier](/Plugins/Notifiers/discord): `timestamp` support and rate-limit prevention
 
 
 ## 3.3.9 (2022-05-07)
@@ -2563,9 +2563,9 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 ### Changed
 - [`series_remove`](/Plugins/series_remove):
-  - Episode identifier is now optional
-  - Optional `forget` parameter to remove from entire database (including `seen` plugin)
-  - [Documented](/Plugins/series_remove)
+    - Episode identifier is now optional
+    - Optional `forget` parameter to remove from entire database (including `seen` plugin)
+    - [Documented](/Plugins/series_remove)
 
 
 ## 3.1.133 (2021-07-22)
@@ -5253,11 +5253,11 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/U
 ### Added
 - bittorrent - expose torrent name in Torrent class ([#1862](https://github.com/Flexget/Flexget/issues/1862))
 - series CLI:
-  - use environment variables for defaults ([#1850](https://github.com/Flexget/Flexget/issues/1850))
-  - manually add entities to series database ([#1856](https://github.com/Flexget/Flexget/issues/1856))
+    - use environment variables for defaults ([#1850](https://github.com/Flexget/Flexget/issues/1850))
+    - manually add entities to series database ([#1856](https://github.com/Flexget/Flexget/issues/1856))
 - series begin ([#1841](https://github.com/Flexget/Flexget/issues/1841)):
-  - season (e.g. S02) accepted as ID, converted to SXXE01 internally
-  - CLI --forget option 
+    - season (e.g. S02) accepted as ID, converted to SXXE01 internally
+    - CLI --forget option 
 - logger - use environment variables for rotating log parameters ([#1857](https://github.com/Flexget/Flexget/issues/1857))
 
 ### Changed
@@ -5350,8 +5350,8 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/U
 [all commits](https://github.com/Flexget/Flexget/compare/2.10.43...2.10.44)
 ### Changed
 - next_series_seasons:
-  - Recognize "Season XX" as season pack
-  - Ensure that 4-digit seasons are recognized as such and not SSEE
+    - Recognize "Season XX" as season pack
+    - Ensure that 4-digit seasons are recognized as such and not SSEE
 strings
 
 ## 2.10.43 (2017-05-09)
@@ -5377,9 +5377,9 @@ strings
 
 ### Added
 - Season packs phase 2 ([#1797](https://github.com/Flexget/Flexget/issues/1797)):
-  - season pack support to CLI `series forget`
-  - forget multiple entities per `series forget` command
-  - Trakt season pack lookup
+    - season pack support to CLI `series forget`
+    - forget multiple entities per `series forget` command
+    - Trakt season pack lookup
 
 
 ## 2.10.40 (2017-04-28)
@@ -5483,7 +5483,7 @@ strings
 ## 2.10.26 (2017-04-04)
 [all commits](https://github.com/Flexget/Flexget/compare/2.10.25...2.10.26)
 ### Added
-- series - [season pack](Plugins/series/season_packs) support phase 1 ([#1710](https://github.com/Flexget/Flexget/issues/1761))
+- series - [season pack](/Plugins/series/season_packs) support phase 1 ([#1710](https://github.com/Flexget/Flexget/issues/1761))
 
 ## 2.10.25 (2017-04-02)
 [all commits](https://github.com/Flexget/Flexget/compare/2.10.24...2.10.25)
@@ -5536,6 +5536,7 @@ strings
 
 ## 2.10.17 (2017-03-18)
 [all commits](https://github.com/Flexget/Flexget/compare/2.10.16...2.10.17)
+
 - npo_watchlist - use `SessionRequests` to rate-limit ([#1739](https://github.com/Flexget/Flexget/issues/1739))
 
 ## 2.10.16 (2017-03-17)
@@ -6134,12 +6135,12 @@ strings
 
 ### Changed
 - [move](/Plugins/move)/[copy](/Plugins/copy) plugins: 
-  - Changed option `filename` to `rename` since it caused issues with [filesystem](/Plugins/filesystem) plugin.
-  - jinja2 replacement render issues will not abort task and not fallback to default.
+    - Changed option `filename` to `rename` since it caused issues with [filesystem](/Plugins/filesystem) plugin.
+    - jinja2 replacement render issues will not abort task and not fallback to default.
 - Daemon:
-  - `flexget daemon reload` has been renamed to `flexget daemon reload-config` to avoid confusion.
-  - `--config-autoreload` action for `flexget daemon start` has been renamed to `--autoreload-config`.
-  - `flexget daemon enable-autoreload` and `flexget daemon disable-autoreload` have been removed as their use was limited and ill-conceived.
+    - `flexget daemon reload` has been renamed to `flexget daemon reload-config` to avoid confusion.
+    - `--config-autoreload` action for `flexget daemon start` has been renamed to `--autoreload-config`.
+    - `flexget daemon enable-autoreload` and `flexget daemon disable-autoreload` have been removed as their use was limited and ill-conceived.
 
 ### Fixed
 - crossmatch: no longer tries to match non-existing fields, fixes [#1503](https://github.com/Flexget/Flexget/issues/1503)
