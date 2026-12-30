@@ -1,0 +1,364 @@
+site_name: FlexGet
+site_url: https://flexget.com/
+repo_url: https://github.com/Flexget/Flexget
+repo_name: Flexget/Flexget
+edit_uri: ""
+docs_dir: docs
+site_dir: site
+copyright: © FlexGet
+validation:
+  absolute_links: ignore  # handled by the hook
+  unrecognized_links: warn
+  anchors: warn
+hooks:
+  - properdocs_hooks.py
+
+nav:
+  - Home: index.md
+  - Install:
+      - Install.md
+      - Run automatically: Install/Autostart.md
+      - Other ways to install:
+          - Docker: Install/Docker.md
+          - Synology: Install/Synology.md
+          - pip: Install/pip.md
+          - From source: Install/Source.md
+  - Upgrade:
+      - Upgrade.md
+      - Upgrade actions: UpgradeActions.md
+      - Changelog: ChangeLog.md
+  - Configuration:
+      - Configuration.md
+      - YAML and common mistakes: Configuration/YAML.md
+      - Entries: Entry.md
+      - Templating: Jinja.md
+      - Qualities: Qualities.md
+      - Web interface: Web-UI.md
+  - Plugins: Plugins.md  # properdocs_hooks.py adds the plugin pages below it
+  - Command line:
+      - CLI.md
+      - Daemon: Daemon.md
+      - Run tasks:
+          - execute: CLI/execute.md
+          - daemon: CLI/daemon.md
+          - check: CLI/check.md
+          - status: CLI/status.md
+          - inject: CLI/inject.md
+      - What FlexGet remembers:
+          - seen: CLI/seen.md
+          - history: CLI/history.md
+          - rejected: CLI/rejected.md
+          - failed: CLI/failed.md
+          - backlog: CLI/backlog.md
+          - archive: CLI/archive.md
+          - database: CLI/database.md
+      - Series and lists:
+          - series: CLI/series.md
+          - movie-list: CLI/movie-list.md
+          - entry-list: CLI/entry-list.md
+          - regexp-list: CLI/regexp-list.md
+          - pending: CLI/pending.md
+          - pending-list: CLI/pending-list.md
+      - Accounts and connections:
+          - trakt: CLI/trakt.md
+          - irc: CLI/irc.md
+          - web: CLI/web.md
+          - torznab: CLI/torznab.md
+      - Information:
+          - plugins: CLI/plugins.md
+          - doc: CLI/doc.md
+          - templates: CLI/templates.md
+          - jinja-filters: CLI/Jinja-Filters.md
+          - export-schema: CLI/export-schema.md
+          - debug-info: CLI/debug-info.md
+  - Examples:
+      - Examples.md
+      - Series:
+          - Download from a feed: Examples/Series.md
+          - Search for missing episodes: Examples/Search-Series.md
+          - Follow series from Trakt: Examples/Trakt-Series.md
+          - Discover new series: Examples/New-Series.md
+          - Skip episodes you have: Examples/Existing-Episodes.md
+      - Movies:
+          - Download well-rated movies: Examples/Movies.md
+          - Download your watchlist: Examples/Movie-Watchlist.md
+          - Wait for better quality: Examples/Movie-Quality.md
+      - Everything else:
+          - Download anything by name: Examples/Anything.md
+          - Sort finished downloads: Examples/Sort-Downloads.md
+          - Remove finished torrents: Examples/Remove-Torrents.md
+          - Send a daily email: Examples/Daily-Email.md
+          - Publish an RSS feed: Examples/Make-RSS.md
+  - Developers:
+      - Developers.md
+      - Write a plugin: Developers/Plugin.md
+      - API: API.md
+      - Logo: LogoAndIcons.md
+  - Help: Help.md
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/flexget-logo.png
+  favicon: assets/flexget-logo.png
+  icon:
+    repo: fontawesome/brands/github
+  font: false  # served from assets/fonts instead of Google, see extra.css
+  features:
+    - navigation.indexes
+    - navigation.path
+    - navigation.prune
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+  # Addresses of the old wiki. Links to them are updated as well.
+  - redirects:
+      redirect_maps:
+        BugReport.md: Help.md
+        CLI/--table-styles.md: CLI.md
+        CLI/pending_approval.md: CLI/pending.md
+        CLI/t411.md: CLI.md
+        Chat.md: Help.md
+        Contribute.md: Developers.md
+        Cookbook.md: Examples.md
+        Cookbook/Advanced.md: Examples.md
+        Cookbook/Anime.md: Examples/Series.md
+        Cookbook/CLISearch.md: Examples/Search-Series.md
+        Cookbook/DailyEmail.md: Examples/Daily-Email.md
+        Cookbook/Deluge.md: Examples.md
+        Cookbook/DelugeToTransmission.md: Examples.md
+        Cookbook/Filter-RSS-Feed.md: Examples/Anything.md
+        Cookbook/ForceStrictMatching.md: Examples/Series.md
+        Cookbook/General.md: Examples.md
+        Cookbook/HeroesComics.md: Examples.md
+        Cookbook/Jdownloader2.md: Examples.md
+        Cookbook/Legendastv.md: Examples.md
+        Cookbook/MailErrorLog.md: Examples.md
+        Cookbook/MakeRssForDownload.md: Examples/Make-RSS.md
+        Cookbook/Move-to-Archive.md: Examples/Sort-Downloads.md
+        Cookbook/Movies.md: Examples/Movies.md
+        Cookbook/Movies/AppleTrailers.md: Examples/Movies.md
+        Cookbook/Movies/MovieList.md: Examples/Movie-Watchlist.md
+        Cookbook/Movies/MyMoviesRSS.md: Examples/Movies.md
+        Cookbook/Movies/Timeframe.md: Examples/Movie-Quality.md
+        Cookbook/Movies/TraktList.md: Examples/Movie-Watchlist.md
+        Cookbook/Movies/TraktUpload.md: Examples/Movies.md
+        Cookbook/Movies/discoverfeed.md: Examples/Movie-Watchlist.md
+        Cookbook/Movies/movie_list_timeframe_upgrade.md: Examples/Movie-Quality.md
+        Cookbook/NBA-RuTracker.org.md: Examples.md
+        Cookbook/NBA-RuTrackerorg.md: Examples.md
+        Cookbook/Series.md: Examples/Series.md
+        Cookbook/Series/Advanced.md: Examples/Series.md
+        Cookbook/Series/AdvancedTransmissionAndDownloadManagement.md: Examples/Series.md
+        Cookbook/Series/CleanTrakt.md: Examples/Trakt-Series.md
+        Cookbook/Series/DelugeMovedone.md: Examples/Series.md
+        Cookbook/Series/DelugeSeriesLabel.md: Examples/Series.md
+        Cookbook/Series/DelugeThetvdbSeries.md: Examples/Series.md
+        Cookbook/Series/DiscoverSeriesWithNewznab.md: Examples/Search-Series.md
+        Cookbook/Series/PlexToPlexDownload.md: Examples/Series.md
+        Cookbook/Series/PremieresGenres.md: Examples/New-Series.md
+        Cookbook/Series/RemoveByExtension.md: Examples/Series.md
+        Cookbook/Series/Search.md: Examples/Search-Series.md
+        Cookbook/Series/SeedDB.md: Examples/Existing-Episodes.md
+        Cookbook/Series/SeriesPresetMultipleRSStoTransmission.md: Examples/Series.md
+        Cookbook/Series/SeriesSabNZBd.md: Examples/Series.md
+        Cookbook/Series/SeriesTransmissionshowRSS.md: Examples/Series.md
+        Cookbook/Series/SeriesTransmissionshowRSSkodi.md: Examples/Sort-Downloads.md
+        Cookbook/Series/SetPath.md: Examples/Series.md
+        Cookbook/Series/SimpleSeries.md: Examples/Series.md
+        Cookbook/Series/Sort.md: Examples/Sort-Downloads.md
+        Cookbook/Series/Template.md: Examples/Series.md
+        Cookbook/Series/TimeframeWithMinMaxQuality.md: Examples/Series.md
+        Cookbook/Series/TraktBegin.md: Examples/Trakt-Series.md
+        Cookbook/Series/duplicates_and_nukes.md: Examples/Series.md
+        Cookbook/Series/monitor_episodes.md: Examples/Series.md
+        Cookbook/Series/next-episode.md: Examples/Series.md
+        Cookbook/Series/pogdesign.md: Examples/Series.md
+        Cookbook/Series/sync_series.md: Examples/Existing-Episodes.md
+        Cookbook/Series/trakt_manager.md: Examples/Trakt-Series.md
+        Cookbook/SimpleEbooks.md: Examples/Anything.md
+        Cookbook/Sports.md: Examples.md
+        Cookbook/SyncImdbTraktList.md: Examples/Movie-Watchlist.md
+        Cookbook/TorrentCleanup.md: Examples/Remove-Torrents.md
+        Cookbook/Transmission.md: Examples.md
+        Cookbook/Transmission/DownloadManagerSetup.md: Examples.md
+        Cookbook/TransmissionToDeluge.md: Examples.md
+        Cookbook/Urlrewrite.md: Examples.md
+        Cookbook/Urlrewrite/allyoulike.md: Examples.md
+        Cookbook/Urlrewrite/anirena.md: Examples.md
+        Cookbook/Users.md: Examples.md
+        Cookbook/Users/404notfound.md: Examples.md
+        Cookbook/Users/AlexTz.md: Examples.md
+        Cookbook/Users/Ghent.md: Examples.md
+        Cookbook/Users/KnockiMov.md: Examples.md
+        Cookbook/Users/Tommynator.md: Examples.md
+        Cookbook/Users/UnNefer.md: Examples.md
+        Cookbook/Users/adrellias.md: Examples.md
+        Cookbook/Users/buthidae.md: Examples.md
+        Cookbook/Users/djnitehawk.md: Examples.md
+        Cookbook/Users/foulou.md: Examples.md
+        Cookbook/Users/hyper_ch.md: Examples.md
+        Cookbook/Users/jordan0321.md: Examples.md
+        Cookbook/Users/jorricks.md: Examples.md
+        Cookbook/Users/lilp.md: Examples.md
+        Cookbook/Users/malkavi.md: Examples.md
+        Cookbook/Users/metaMMA.md: Examples.md
+        Cookbook/Users/paulpoco.md: Examples.md
+        Cookbook/Users/qvazzler.md: Examples.md
+        Cookbook/execprowl.md: Examples.md
+        Cookbook/export.md: Examples.md
+        Cookbook/mysql_input.md: Examples.md
+        Cookbook/pushbullet.md: Examples.md
+        Cookbook/pushbullet-complete-body.md: Examples.md
+        Cookbook/rTorrent.md: Examples.md
+        Cookbook/thepiratebay.md: Examples.md
+        Cookbook/uTorrent.md: Examples.md
+        Daemon/Startup.md: Install/Autostart.md
+        ExecuteArguments.md: CLI/execute.md
+        Developers/Profiling.md: Developers.md
+        Developers/TDD.md: Developers.md
+        Drafts.md: Developers.md
+        EnvironmentVariables.md: Configuration.md
+        FilterOperations.md: Entry.md
+        Filtering.md: Entry.md
+        GitHubInstall.md: Install/Source.md
+        GlobalSection.md: Configuration.md
+        InstallWizard.md: Install.md
+        InstallWizard/BuffaloLinkstation.md: Install.md
+        InstallWizard/Docker.md: Install/Docker.md
+        InstallWizard/Linux.md: Install.md
+        InstallWizard/Linux/AutoStart.md: Install/Autostart.md
+        InstallWizard/Linux/Environment.md: Install.md
+        InstallWizard/Linux/Environment/FlexGet.md: Install.md
+        InstallWizard/Linux/Environment/FlexGet/Scheduling.md: Install.md
+        InstallWizard/Linux/NoRoot/InstallVirtualenv/FlexGet.md: Install.md
+        InstallWizard/Linux/NoRoot/InstallVirtualenv/FlexGet/Scheduling.md: Install.md
+        InstallWizard/Linux/NoRoot/Py26/FlexGet.md: Install.md
+        InstallWizard/Linux/NoRoot/Py26/FlexGet/Scheduling.md: Install.md
+        InstallWizard/Linux/Scheduling.md: Install/Autostart.md
+        InstallWizard/OSX.md: Install.md
+        InstallWizard/OSX/Autorun.md: Install/Autostart.md
+        InstallWizard/OSX/Flexget.md: Install.md
+        InstallWizard/OSX/OtherMethods.md: Install.md
+        InstallWizard/OSX/Python.md: Install.md
+        InstallWizard/OpenWrt.md: Install.md
+        InstallWizard/Partial/Crontab.md: Install/Autostart.md
+        InstallWizard/Partial/InstallVirtualenv.md: Install.md
+        InstallWizard/Plugbox.md: Install.md
+        InstallWizard/QNAP.md: Install.md
+        InstallWizard/RPi4Lite.md: Install/pip.md
+        InstallWizard/ReadyNAS.md: Install.md
+        InstallWizard/SynologyNAS.md: Install/Synology.md
+        InstallWizard/SynologyNAS/Docker.md: Install/Synology.md
+        InstallWizard/SynologyNAS/FlexGet.md: Install.md
+        InstallWizard/SynologyNAS/FlexGet/Scheduling.md: Install/Synology.md
+        InstallWizard/SynologyNAS/PythonPackage.md: Install/Synology.md
+        InstallWizard/SynologyNAS/Upstart.md: Install.md
+        InstallWizard/Windows.md: Install.md
+        InstallWizard/Windows/FlexGet.md: Install.md
+        InstallWizard/Windows/FlexGet/Scheduling.md: Install/Autostart.md
+        InstallWizard/uv.md: Install.md
+        LogoContest.md: LogoAndIcons.md
+        MoreExamples.md: Examples.md
+        Movie-Search.md: Examples/Movie-Watchlist.md
+        NeedHelp.md: Help.md
+        Participate.md: Developers.md
+        PipProblems.md: Install/pip.md
+        LazyField.md: Entry.md
+        PitFalls.md: Configuration/YAML.md
+        PluginError.md: Developers/Plugin.md
+        Plugins/anime_relations.md: Plugins.md
+        Plugins/Searches.md: Searches.md
+        Plugins/horriblesubs.md: Searches.md
+        Searches/1337x.md: Searches.md
+        Searches/argenteam.md: Searches.md
+        Searches/awesomehd.md: Searches.md
+        Searches/cpasbien.md: Searches.md
+        Searches/descargas2020.md: Searches.md
+        Searches/divxatope.md: Searches.md
+        Searches/fuzer.md: Searches.md
+        Searches/morethantv.md: Searches.md
+        Searches/ptn.md: Searches.md
+        Searches/solidtorrents.md: Searches.md
+        Searches/t411.md: Searches.md
+        Plugins/urlrewrite_newznab.md: Searches/newznab.md
+        Searches/urlrewrite_newznab.md: Searches/newznab.md
+        Searches/filelist.md: Searches/filelist_api.md
+        RSS.md: Plugins/rss.md
+        Resolvers.md: URLRewriters.md
+        Roadmap.md: Developers.md
+        StillConfusedYaml.md: Configuration/YAML.md
+        TerminalTable.md: CLI.md
+        TipsAndTricks.md: Configuration.md
+        Trakt_Authentication.md: CLI/trakt.md
+        Upgrade/AutoUpgrade.md: Upgrade.md
+        Upgrade/Git.md: Upgrade.md
+        Upgrade/Partial/Backup.md: Upgrade.md
+        Upgrade/Partial/Verify.md: Upgrade.md
+        Upgrade/Pip.md: Upgrade.md
+        WatchDirectory.md: Configuration.md
+        Web-UI/v1.md: Web-UI.md
+        Web-UI/v2.md: Web-UI.md
+        YamlTutorial.md: Configuration/YAML.md
+        home.md: index.md
+
+extra_css:
+  - assets/extra.css
+extra_javascript:
+  - assets/plugin-filter.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Flexget/Flexget
+      name: Source code
+    - icon: material/forum
+      link: https://github.com/Flexget/Flexget/discussions
+      name: Forum
+    - icon: material/bug
+      link: https://github.com/Flexget/Flexget/issues
+      name: Bug reports
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - nl2br  # single line breaks are kept, as they were on the wiki
+  - sane_lists
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      default_lang: yaml  # nearly all unlabelled examples are configuration
+  - pymdownx.magiclink
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tilde:
+      subscript: false

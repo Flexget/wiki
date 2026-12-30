@@ -1,0 +1,22 @@
+version: "3"
+
+vars:
+  # The theme still installs mkdocs as a dependency, but the site is built by properdocs
+  UVX: uvx --from properdocs==1.6.7 --with mkdocs-material==9.7.7 --with mkdocs-redirects==1.2.3
+  FLEXGET: "3.24.0"
+
+tasks:
+  docs:cli:
+    desc: Update the command line reference, and check the examples, with the FlexGet version set above
+    cmds:
+      - PYTHONHASHSEED=0 uvx --from "flexget[locked]=={{.FLEXGET}}" python cli_reference.py  # some plugins list their options in random order
+
+  docs:build:
+    desc: Build the docs site into ./site
+    cmds:
+      - "{{.UVX}} properdocs build --strict"
+
+  docs:serve:
+    desc: Serve the docs site with live reload on localhost:8000
+    cmds:
+      - "{{.UVX}} properdocs serve"

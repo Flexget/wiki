@@ -1,0 +1,14 @@
+{% extends "main.html" %}
+
+{% block extrahead %}
+  <script>
+    // The old wiki also served every page below /en/
+    // \/* also drops extra slashes, so that /en//example.com cannot lead to another site
+    if (/^\/en(\/|$)/.test(location.pathname))
+      location.replace(location.pathname.replace(/^\/en\/*/, "/") + location.search + location.hash)
+  </script>
+{% endblock %}
+
+{% block content %}
+  <h1>404 - Not found</h1>
+{% endblock %}
