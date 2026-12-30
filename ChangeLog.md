@@ -11,9 +11,15 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---1ee3e01ae50160fab9d3c03c0a9b5c738593c513--->
+<!---917dabbe7df310c97786cdecb43a1d621eead123--->
 
-## 3.25.0.dev (unreleased)
+## 3.25.1.dev (unreleased)
+
+<!---7ec15fd2f13f0f0cd083c7f8cfa70b62fd0555fb--->
+
+## 3.25.0 (2026-12-30)
+
+[all commits](https://github.com/Flexget/Flexget/compare/v3.24.0...v3.25.0)
 
 ### Fixed
 
@@ -37,8 +43,6 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 
 - Plugins for sites that no longer exist
 - argenteam, awesomehd, cpasbien, ettv, horriblesubs, notwhatcd, torrentz - sites no longer exist
-
-<!---049b91b8a827078d41a36aa1f7f8cdb1bb75a2e2--->
 
 ## 3.24.0 (2026-12-30)
 
