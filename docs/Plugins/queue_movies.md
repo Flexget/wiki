@@ -7,13 +7,13 @@ title: queue_movies
 !!! danger ""
     Plugin Replaced!
 
-This plugin was replaced with [movie_queue](/Plugins/movie_queue) in v1.2.247.
+This plugin was replaced with `movie_queue` in v1.2.247, which has since been replaced with [movie_list](List/movie_list.md).
 
 The below information is stored for archival purposes and can no longer be used with FlexGet.
 
 ## Archived information
 
-This plugin is an output plugin that adds a movies to your [movie_queue](/Plugins/movie_queue) for each accepted entry in a task. This plugin alone is not useful. To accept the queued movies you will need a task with [movie_queue](/Plugins/movie_queue) in it.
+This plugin is an output plugin that adds a movies to your `movie_queue` for each accepted entry in a task. This plugin alone is not useful. To accept the queued movies you will need a task with `movie_queue` in it.
 
 With this you could for example queue all movies in your imdb watchlist by creating following task.
 
@@ -44,7 +44,7 @@ tasks:
 
 These are not tasks in traditional FlexGet sense as they don't download anything. Instead they are more like utility tasks.
 
-Queue movies will work best with entries containing imdb_id/url or tmdb, if they're not available it will try to get them on it's own. Relying on this will mean that some of the entries may not be added to the [movie_queue](/Plugins/movie_queue).
+Queue movies will work best with entries containing imdb_id/url or tmdb, if they're not available it will try to get them on it's own. Relying on this will mean that some of the entries may not be added to the `movie_queue`.
 
 ## Options
 

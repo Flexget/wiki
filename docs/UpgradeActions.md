@@ -618,7 +618,7 @@ As an effort to provide more consistent configuration and better user experience
 *   `emit_digest`:
     *   changed to [from_digest](Plugins/from_digest.md)
 *   `emit_uoccin`:
-    *   changed to [from_uoccin](/Plugins/from_uoccin)
+    *   changed to `from_uoccin`
 *   `dynamic_imdb`:
     *   changed to [from_imdb](Plugins/from_imdb.md)
 *   `trakt_add`, `trakt_remove`:
@@ -702,7 +702,7 @@ The search plugin is called henceforth `t411` instead of `torrent411`. Credentia
 
 **t411 replace torrent411 urlrewritter for as input plugin**
 
-You can no longer use the plugin `html` or `rss` for scraping the Torrent411 website. Instead, use the [t411 input plugin](/Plugins/t411).
+You can no longer use the plugin `html` or `rss` for scraping the Torrent411 website. Instead, use the `t411` input plugin.
 
 ### 1.2.410 -- 2015.12.16
 

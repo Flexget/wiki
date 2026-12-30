@@ -68,7 +68,7 @@ notify:
 notify:
   entries:
     title: >
-      {%if task in ["task_a","task_b"](/"task_a","task_b")%} New movie added to queue
+      {%if task in ["task_a","task_b"]%} New movie added to queue
       {%else%}Download Started from task {{task}}
       {%endif%}
     message: >

@@ -4,7 +4,7 @@ title: manual
 
 # Manual
 
-Any tasks that have this plugin enabled will not be run unless they are explicitly called with the [--task](/Plugins/--task) plugin.
+Any tasks that have this plugin enabled will not be run unless they are explicitly called with the [--tasks](--tasks.md) option.
 
 **Example:**
 

@@ -4,7 +4,7 @@ title: letterboxd
 
 # Letterboxd
 
-This plugin produces an [entry](/Entry) for each film in any public [Letterboxd](http://letterboxd.com) list. These entries can then be added to the [movie_queue](/movie_queue#AddingRemovingusingTasks), used to initiate a search with [discover](discover.md), or passed to some other [output plugin](../Plugins.md#output). Results are cached for two hours to avoid flooding the site.
+This plugin produces an [entry](/Entry) for each film in any public [Letterboxd](http://letterboxd.com) list. These entries can then be added to the [movie_list](List/movie_list.md), used to initiate a search with [discover](discover.md), or passed to some other [output plugin](../Plugins.md#output). Results are cached for two hours to avoid flooding the site.
 
 ## Configuration
 
@@ -39,10 +39,11 @@ The plugin can easily be used to queue up films from your Letterboxd watchlist t
 tasks:
   queue-letterboxd-watchlist:
     letterboxd:
-      username: *****
+      username: some-user
       list: watchlist
     accept_all: yes
-    movie_queue: add
+    list_add:
+      - movie_list: my movies
 ```
 
 In addition to `title`, `url`, `imdb_id`, `tmdb_id`, `movie_name` and `movie_year`, [entries](/Entry) created by the plugin are populated with a few site-specific fields:
@@ -59,11 +60,12 @@ You can of course [filter](../Plugins.md#filter) against any of these fields. `l
 tasks:
   queue-well-reviewed-films:
     letterboxd:
-      username: *****
+      username: some-user
       list: diary
     if:
       - 'letterboxd_uscore >= 8': accept
-    movie_queue: add
+    list_add:
+      - movie_list: my movies
 ```
 
 When dealing with large lists, it may be worthwhile to feed entries to an intermediary plugin such as [`trakt_list`](List/trakt_list.md) with [`list_add`](List/list_add.md). There is no publicly available [API for Letterboxd](http://letterboxd.com/api-coming-soon/) as of yet, so the plugin works by combing through the HTML source code for each film's page on the site. This isn't particularly fast if you want to, say, use [crossmatch](crossmatch.md) to reject films you've marked as seen on Letterboxd. In that case, you could have your config set up like this:
@@ -72,13 +74,13 @@ When dealing with large lists, it may be worthwhile to feed entries to an interm
 tasks:
   add-to-trakt:
     letterboxd:
-      username: *****
+      username: some-user
       list: watched
       sort_by: added
       max_results: 20  # <--- Set depending on how often you run the task; high enough that it will catch all new entries,
     accept_all: yes    #      but low enough so as not to parse (much) more of the list than is necessary. 
     trakt_add:
-      username: *****
+      username: some-user
       password: *****
       list: watched
 
@@ -88,7 +90,7 @@ tasks:
     crossmatch:
       from:
         - trakt_list:
-            username: *****
+            username: some-user
             password: *****
             list: watched
             type: movies

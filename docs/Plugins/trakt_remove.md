@@ -28,7 +28,7 @@ trakt_remove:
   username: <trakt username>
   account: <flexget account name>
   list: <list name>
-  type: [auto|shows|seasons|episodes|movies](/auto|shows|seasons|episodes|movies)
+  type: [auto|shows|seasons|episodes|movies]
 ```
 
 The `list` option can be one of the built in trakt lists, `collection`, `watched`, or `watchlist`, or the name of one of your custom trakt lists.

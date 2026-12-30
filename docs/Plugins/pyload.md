@@ -28,12 +28,12 @@ pyload:
   package: <package>
   package_password: <package_password>
   folder: <folder>
-  queue: [yes|no](/yes|no)
-  parse_url: [yes|no](/yes|no)
+  queue: [yes|no]
+  parse_url: [yes|no]
   hoster:
     - List of prefered hoster
-  multiple_hoster: [yes|no](/yes|no)
-  enabled: [yes|no](/yes|no)
+  multiple_hoster: [yes|no]
+  enabled: [yes|no]
 ```
 
 Default values for the config elements:

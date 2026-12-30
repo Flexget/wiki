@@ -43,7 +43,7 @@ regexp_parse:
   keys:
     title:
       regexps:
-        - {regexp: '(?<=<title><!\[CDATA\[).*?(?=\](/).*?(?=\)\]></title>)'} #comment
+        - {regexp: '(?<=<title><!\[CDATA\[).*?(?=\]\]></title>)'} #comment
     url:
       regexps:
         - {regexp: "magnet:.*?(?=])"}

@@ -1,11 +1,12 @@
 """Build the plugin sidebar, and resolve wiki.js style links."""
 
+import logging
 import re
 from pathlib import Path
 
 from properdocs.utils import get_relative_url
 
-WIKI = "https://flexget.com/"
+log = logging.getLogger("properdocs.hooks")
 HREF = re.compile(r'(<a\b[^>]*?\bhref=")/(?!/)([^"#]*)')
 ROW = re.compile(r"\| *\[([^\]]+)\]\((Plugins/[^)#]+\.md)\)")
 
@@ -59,7 +60,7 @@ def on_page_markdown(markdown, page, config, files):
 
 
 def on_page_content(html, page, config, files):
-    """Links to /Page, as in ChangeLog.md, work like on the old wiki. Unknown pages go to flexget.com."""
+    """Links to /Page, as in ChangeLog.md, work like on the old wiki. Unknown pages are a warning, which fails the build."""
     local = {f.src_uri.removesuffix(".md"): f.url for f in files.documentation_pages()}
     local[""] = local["index"]
     for old, new in config["plugins"]["redirects"].config["redirect_maps"].items():
@@ -67,6 +68,9 @@ def on_page_content(html, page, config, files):
 
     def replace(match):
         path = match[2].strip("/")
-        return match[1] + (get_relative_url(local[path], page.url) if path in local else WIKI + path)
+        if path not in local:
+            log.warning(f"Doc file '{page.file.src_uri}' links to '/{path}', which does not exist")
+            return match[0]
+        return match[1] + get_relative_url(local[path], page.url)
 
     return HREF.sub(replace, html)

@@ -2,7 +2,7 @@
 title: scheduler
 ---
 
-# [Daemon](/Daemon]) > Scheduler
+# [Daemon](/Daemon) > Scheduler
 
 The scheduler is a plugin for use in daemon mode which can execute tasks periodically.
 

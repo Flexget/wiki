@@ -8,15 +8,19 @@ These are plugins that are made by third parties, not common, actively maintaine
 
 ### Adding Your Plugin
 
-If you wish to add your plugin to this list, please edit this page and add a new row in the "Third-Party Plugins" table. The template and instructions for a plugin wiki page is found [here](/Site/ThirdPartyPluginTemplate).
+To add your plugin to this list, open a pull request in the [documentation repository](https://github.com/Flexget/wiki):
 
-Your plugin's wiki page must be located under `/Plugins` on this site, unless it is a search plugin, in which case it belongs under `/Searches`. For example, `/Plugins/my_plugin_name` or `/Searches/my_plugin_name`. `my_plugin_name` must correspond to your plugin's name as it is used in the config file. Visiting https://flexget.com/Plugins/&lt;my_plugin_name> will result in an editor screen that allows you to add the new wiki page.
+1. Create the page `docs/Plugins/my_plugin_name.md`. Use the name of your plugin in the configuration as the file name. You can use [`app_deluge_find`](app_deluge_find.md) as an example.
+2. Explain what the plugin does, how to install it, and what its options are. Include an example configuration.
+3. Link to the plugin's source code, and to the place where users can report problems with it.
+4. Add a row to the table below.
 
 ### Third-Party Plugins
 
-Refer to the wiki page for download link and installation instructions.
+Each page has a download link and installation instructions.
+
 | **Name** | **Description** |
-| --- | --- | --- |
+| --- | --- |
 | [`app_deluge_find`](app_deluge_find.md) | Plugin specifically for macOS which provides compatibility with Deluge.app (instead of requiring installation of the deluge package). |
 
 ### FlexGet Extras Package
@@ -25,13 +29,13 @@ These plugins are not included in the core package and must be installed from th
 
 | **Name** | **Description** |
 | --- | --- |
-| [`uoccin_emit`](/Plugins/uoccin_emit) | Produce entries from a [Uoccin](https://github.com/tarzasai/Uoccin) data file |
-| [`uoccin_collection_add`](/Plugins/uoccin_collection) | Mark all the accepted movies/episodes as collected in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_collection_remove`](/Plugins/uoccin_collection) | Unmark all the accepted movies/episodes as collected in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_watched_true`](/Plugins/uoccin_watched) | Mark all the accepted movies/episodes as watched in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_watched_false`](/Plugins/uoccin_watched) | Unmark all the accepted movies/episodes as watched in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_watchlist_add`](/Plugins/uoccin_watchlist) | Add all the accepted movies/series in the watchlist inside the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_watchlist_remove`](/Plugins/uoccin_watchlist) | Remove all the accepted movies/series from the watchlist inside the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_subtitles`](/Plugins/uoccin_subtitles) | Update the list of subtitles downloaded for the accepted movies/series in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_lookup`](/Plugins/uoccin_lookup) | Fetch all the supported information from the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
-| [`uoccin_reader`](/Plugins/uoccin_reader) | Synchronize a [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_emit` | Produce entries from a [Uoccin](https://github.com/tarzasai/Uoccin) data file |
+| `uoccin_collection_add` | Mark all the accepted movies/episodes as collected in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_collection_remove` | Unmark all the accepted movies/episodes as collected in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_watched_true` | Mark all the accepted movies/episodes as watched in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_watched_false` | Unmark all the accepted movies/episodes as watched in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_watchlist_add` | Add all the accepted movies/series in the watchlist inside the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_watchlist_remove` | Remove all the accepted movies/series from the watchlist inside the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_subtitles` | Update the list of subtitles downloaded for the accepted movies/series in the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_lookup` | Fetch all the supported information from the [Uoccin](https://github.com/tarzasai/Uoccin) data file. |
+| `uoccin_reader` | Synchronize a [Uoccin](https://github.com/tarzasai/Uoccin) data file. |

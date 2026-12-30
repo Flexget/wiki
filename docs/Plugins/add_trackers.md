@@ -14,4 +14,4 @@ add_trackers:
   - udp://tracker2.com/announce
 ```
 
-TIP: You can use [global preset](/Plugins/preset) in configuration to make this enabled on all feeds.
+TIP: You can use a [template](template.md) named `global` to enable this in all tasks.

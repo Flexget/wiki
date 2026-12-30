@@ -9,10 +9,10 @@ Allows running only selected tasks from the config.
 **Syntax:**
 
 ```
---tasks <TASK> [TASK](/TASK)
+--tasks <TASK> [<TASK> ...]
 ```
 
-where the given task names can also be glob patterns (i.e. using `*`, `?` or `[charsets](/charsets)`).
+where the given task names can also be glob patterns (i.e. using `*`, `?` or `[charsets]`).
 
 **Example:**
 
@@ -27,7 +27,7 @@ flexget execute --tasks mytask
 If you would like to run multiple tasks you can list them separated by spaces. This example runs `my task` and `yourtask`:
 
 ```
-flexget execute —-tasks "my task" yourtask
+flexget execute --tasks "my task" yourtask
 ```
 
 **Pattern example:**

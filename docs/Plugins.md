@@ -324,12 +324,11 @@ These provide metainfo (ie. fields) to [Entry](/Entry).
 | [rottentomatoes_lookup](Plugins/rottentomatoes_lookup.md) | Enable Rotten Tomatoes parsing for Rotten Tomatoes fields on-demand. |
 | [thetvdb_lookup](Plugins/thetvdb_lookup.md) | Fetch series information from http://thetvdb.com/ |
 | [tmdb_lookup](Plugins/tmdb_lookup.md) | Enable http://www.themoviedb.org/ parsing for tmdb fields on-demand. |
-| [torrent_files](/Plugins/torrent_files) | Builtin. Parse torrent files for metadata |
+| torrent_files | Builtin. Parse torrent files for metadata |
 | [trakt_lookup](Plugins/trakt_lookup.md) | Enable http://trakt.tv/ parsing for trakt fields on-demand. |
 | [tvmaze_lookup](Plugins/tvmaze_lookup.md) | Enable http://tvmaze.com/ parsing for tvmaze fields on-demand. |
 | [bluray_lookup](Plugins/bluray_lookup.md) | Enable http://m.blu-ray.com/ parsing for bluray fields on-demand. |
 | [nfo_lookup](Plugins/nfo_lookup.md) | Read movie information from an [nfo file](http://kodi.wiki/view/NFO_files) (specially useful for [Kodi](https://kodi.tv/) libraries).
-| [anime_relations](/Plugins/anime_relations) | Populate IDs for different anime databases, TVDB, TMDB and IMDB |
 | [check_subtitles](Plugins/check_subtitles.md) | Check subtitles presence for local files. |
 | [metainfo_movie](Plugins/metainfo_movie.md) | Call internal movie parser to parse task entries and generated movie related data. |
 | [metainfo_series](Plugins/metainfo_series.md) | Use internal series parser to parse task entries and generated series related data. |
