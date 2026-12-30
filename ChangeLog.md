@@ -11,12 +11,13 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---0002f11500d99f614cb9773289b682f680fd1ac4--->
+<!---5444d9fa041749c2fa5b9d7acf3bfb08a2674d26--->
 
 ## 3.25.0.dev (unreleased)
 
 ### Fixed
 
+- Bugs in the redacted, 1337x, hebits, alpharatio, limetorrents and torrentday plugins
 - regexp_list - Fix crash in regexp-list list command
 - seen - Correct help of seen forget command
 - regexp_list - Fix crash when deleting a regexp that is not in the list
