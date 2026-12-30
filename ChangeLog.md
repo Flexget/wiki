@@ -11,9 +11,13 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---bd7364b22ddb413875d37823ce966db7bcdf0700--->
+<!---699d920139be1a3b158281d4c7a6f313ec5913df--->
 
 ## 3.24.1.dev (unreleased)
+
+### Fixed
+
+- series - accept specials when begin is set- series - allow season 0 specials before begin in tracking check- series - keep season 0 parsed as ep so test_zeroes passes- series - accept specials when begin is set
 
 <!---049b91b8a827078d41a36aa1f7f8cdb1bb75a2e2--->
 
