@@ -11,12 +11,13 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---902590ec49be63d35638b3305e07530a99a6ce95--->
+<!---a9d864fec1c4ed81757c44f9c98cfc92bbdbbd85--->
 
 ## 3.25.0.dev (unreleased)
 
 ### Fixed
 
+- DelugeRPCClient version 2.2+ compatibility
 - Bugs in the redacted, 1337x, hebits, alpharatio, limetorrents and torrentday plugins
 - regexp_list - Fix crash in regexp-list list command
 - seen - Correct help of seen forget command
