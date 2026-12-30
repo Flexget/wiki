@@ -18,6 +18,41 @@ This page contains information about configuration file format changes, as well 
 
 Starting from version 2.0.0 we are using semantic versioning, in the form that any increase in the second digit means that configuration is not necessarily backwards compatible and may need to be updated. Therefore this page is generally only updated after each 2.x.0 release.
 
+### **3.24.0** - 2026-12-30
+
+#### [free_space](/Plugins/free_space)
+
+When using the `host` option, the identity of the SSH server is now verified. The task is aborted if the server is not in `~/.ssh/known_hosts` of the user running FlexGet. Either add it there, for example by connecting to the server once with `ssh` as that user, or set the key with the new `host_key` option:
+
+```yaml
+free_space:
+  space: 5000
+  host: example.com
+  user: user
+  ssh_key_filepath: /path/to/key
+  path: /data
+  host_key:
+    key_type: ssh-ed25519  # or ssh-rsa
+    public_key: AAAA...
+```
+
+The key can be listed with `ssh-keyscan example.com`. Check that it matches the key on the server itself, e.g. `/etc/ssh/ssh_host_ed25519_key.pub`.
+
+#### [mqtt](/Plugins/Notifiers/mqtt)
+
+- The certificate and host name of the broker are now verified when `encrypted_communication` is enabled. If the broker uses a self-signed certificate or a private CA, set `broker_ca_cert`. Verification can be turned off with `validate_broker_cert: no`, but this is not secure.
+
+  ```yaml
+  mqtt:
+    broker_address: mqtt.example.com
+    broker_port: 8883
+    topic: flexget/notifications
+    encrypted_communication: yes
+    certificates:
+      broker_ca_cert: /path/to/ca.crt
+  ```
+- `username` and `password` are now sent to the broker. Earlier versions ignored them, so check that they are correct. Without TLS they are sent in plain text.
+
 ### **3.23.0** - 2026-12-27
 
 #### [move](/Plugins/move), [copy](/Plugins/copy) and [symlink](/Plugins/symlink)

@@ -20,10 +20,10 @@ dateCreated: 2022-09-18T04:52:44.526Z
       <div style="flex: 1 1 380px;">
         <div style="font-size: 22px; font-weight: 600; line-height: 1.3; color: #b71c1c;">
           <i class="mdi mdi-shield-alert" style="color: #b71c1c;"></i>
-          Security update: upgrade to 3.23.0
+          Security update: upgrade to 3.24.0
         </div>
         <div style="margin-top: 4px; font-size: 15px; line-height: 1.5;">
-          Older versions have vulnerabilities that allow remote code execution. All users should upgrade immediately.
+          Versions before 3.23.0 have vulnerabilities that allow remote code execution, and 3.24.0 fixes a further issue. All users should upgrade immediately.
         </div>
       </div>
       <a href="/Upgrade"
@@ -31,6 +31,22 @@ dateCreated: 2022-09-18T04:52:44.526Z
     </div>
 
     <!-- One block per vulnerability, newest first -->
+    <div style="padding: 16px 24px; border-bottom: 1px solid #eeeeee;">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;">
+        <strong style="flex: 1 1 320px; font-size: 16px;">Server identity is not verified by the free_space and mqtt plugins</strong>
+        <span style="font-size: 13px; color: #1b5e20; background: #e8f5e9; border-radius: 4px; padding: 2px 8px;">Fixed in 3.24.0</span>
+      </div>
+      <div style="margin-top: 4px; font-size: 15px; line-height: 1.5;">
+        An attacker on the network path can impersonate the server. You are affected if you use <b>free_space</b> with the <b>host</b> option, or <b>mqtt</b> with <b>encrypted_communication</b>.
+      </div>
+      <div style="margin-top: 4px; font-size: 15px; line-height: 1.5;">
+        After upgrading, <b>free_space</b> needs the server in <b>known_hosts</b> or the new <b>host_key</b> option, and <b>mqtt</b> needs <b>broker_ca_cert</b> if the broker uses a self-signed certificate.
+      </div>
+      <div style="margin-top: 4px; font-size: 13px; color: #666666;">
+        2026-12-30, high severity. Reported by fazralbs.
+      </div>
+    </div>
+
     <div style="padding: 16px 24px; border-bottom: 1px solid #eeeeee;">
       <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;">
         <strong style="flex: 1 1 320px; font-size: 16px;">Crafted file names and titles can run commands</strong>
