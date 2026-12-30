@@ -11,9 +11,9 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---cb9350dcba199af7beda65a39685b4a375a6a4ad--->
+<!---0002f11500d99f614cb9773289b682f680fd1ac4--->
 
-## 3.24.1.dev (unreleased)
+## 3.25.0.dev (unreleased)
 
 ### Fixed
 
@@ -25,6 +25,10 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 - series - accept specials when begin is set
 - pathscrub - scrub Windows reserved device names
 - torrent_files - Decode directory names which are not UTF-8
+
+### Changed
+
+- myepisodes, myepisodes_list - Use the official API. `username` and `password` are replaced by `api_key`
 
 <!---049b91b8a827078d41a36aa1f7f8cdb1bb75a2e2--->
 
