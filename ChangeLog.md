@@ -11,7 +11,7 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---5444d9fa041749c2fa5b9d7acf3bfb08a2674d26--->
+<!---902590ec49be63d35638b3305e07530a99a6ce95--->
 
 ## 3.25.0.dev (unreleased)
 
@@ -30,6 +30,11 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 ### Changed
 
 - myepisodes, myepisodes_list - Use the official API. `username` and `password` are replaced by `api_key`
+
+### Removed
+
+- Plugins for sites that no longer exist
+- argenteam, awesomehd, cpasbien, ettv, horriblesubs, notwhatcd, torrentz - sites no longer exist
 
 <!---049b91b8a827078d41a36aa1f7f8cdb1bb75a2e2--->
 
