@@ -1,5 +1,5 @@
 site_name: FlexGet
-site_url: https://flexget.com/
+site_url: !ENV [SITE_URL, "https://flexget.com/"]
 repo_url: https://github.com/Flexget/Flexget
 repo_name: Flexget/Flexget
 edit_uri: ""
