@@ -16,12 +16,7 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 ## 3.24.0.dev (unreleased)
 
 
-<!---3c2f573b2d7dd4aa4523931a646b36a11ba9d7ef--->
-
-## 3.23.1 (2026-12-30)
-
-[all commits](https://github.com/Flexget/Flexget/compare/v3.23.0...v3.23.1)
-
+<!---93a2a56c7b56d667e848bd5147b286416f6114aa--->
 
 ## 3.23.0 (2026-12-27)
 
