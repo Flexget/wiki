@@ -18,7 +18,7 @@ This uses the official Docker image, so you get new FlexGet versions as soon as 
 ```yaml title="compose.yaml"
 services:
   flexget:
-    image: flexget/flexget:3.24
+    image: flexget/flexget:latest
     container_name: flexget
     command: daemon start
     restart: unless-stopped

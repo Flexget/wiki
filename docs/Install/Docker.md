@@ -19,7 +19,7 @@ Create a directory for FlexGet, with this `compose.yaml` in it:
 ```yaml title="compose.yaml"
 services:
   flexget:
-    image: flexget/flexget:3.24
+    image: flexget/flexget:latest
     container_name: flexget
     command: daemon start
     restart: unless-stopped
@@ -32,7 +32,7 @@ services:
 
 Change these to suit you:
 
-- **`image`**: use the current version number, see [choosing a version](#choosing-a-version).
+- **`image`**: `latest` is the newest release. To stay on one version, see [choosing a version](#choosing-a-version).
 - **`TZ`**: your [time zone name](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 - **`/path/to/downloads`**: where downloaded files should go. FlexGet sees this directory as `/downloads`, so use that path in your configuration.
 
@@ -65,13 +65,15 @@ docker compose exec flexget flexget execute
 
 | Tag | What you get |
 | --- | --- |
-| `3.24` | The newest fixes for one minor version. Recommended. |
-| `3.24.0` | Exactly this version |
-| `3` | The newest 3.x release |
 | `latest` | The newest release |
+| `X` | The newest release of one major version |
+| `X.Y` | The newest fixes for one minor version |
+| `X.Y.Z` | Exactly this version |
 | `develop` | Unreleased code from the develop branch |
 
-New minor versions sometimes need changes to your configuration. Naming one in `compose.yaml` lets you decide when to move. Don't stay behind for long, though, because security fixes are made in new versions.
+Replace the letters with numbers from the [list of releases](https://github.com/Flexget/Flexget/releases).
+
+New minor versions sometimes need changes to your configuration. Naming one in `compose.yaml`, as `X.Y`, lets you decide when to move. Don't stay behind for long, though, because security fixes are made in new versions.
 
 ## Updating
 
@@ -93,11 +95,11 @@ services:
 If a plugin needs a library that isn't in the image, build your own on top of it. Put this `Dockerfile` next to `compose.yaml`:
 
 ```dockerfile title="Dockerfile"
-FROM flexget/flexget:3.24
+FROM flexget/flexget:latest
 RUN pip install --no-cache-dir PACKAGE
 ```
 
-In `compose.yaml`, replace the `image` line with `build: .` and start it with `docker compose up -d --build`. To update later, change the version in the `Dockerfile` and run the same command.
+In `compose.yaml`, replace the `image` line with `build: .` and start it with `docker compose up -d --build`. To update later, see [Upgrade](../Upgrade.md).
 
 ## Community images
 

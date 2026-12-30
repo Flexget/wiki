@@ -41,13 +41,13 @@ Use the same method you installed with:
 
 === "Docker"
 
-    Change the version in `compose.yaml`, then:
+    If `compose.yaml` names a version instead of `latest`, change it first. Then:
 
     ```bash
     docker compose pull
     ```
 
-    If you [build your own image](Install/Docker.md#additional-packages), change the version in the `Dockerfile` and run `docker compose build --pull` instead.
+    If you [build your own image](Install/Docker.md#additional-packages), the version is in the `Dockerfile`, and the command is `docker compose build --pull`.
 
 === "pip"
 
@@ -111,7 +111,7 @@ Then start FlexGet again the way you normally do. The commands are in [Run autom
 
     === "Docker"
 
-        Change the version in `compose.yaml` back, then:
+        Change the image in `compose.yaml` to `flexget/flexget:VERSION`, then:
 
         ```bash
         docker compose pull
