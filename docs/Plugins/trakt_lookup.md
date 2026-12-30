@@ -133,7 +133,7 @@ trakt_lookup:
 | trakt_actors.death |  Date actor died in python.date format  |
 | trakt_actors.homepage |  Official url for actor  |
 
-`NOT ALL FIELS AVAILABLE`
+`NOT ALL FIELDS AVAILABLE`
 
 | Trakt_lookup translations fields  |  Description  |
 | --- | --- |
