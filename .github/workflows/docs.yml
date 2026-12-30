@@ -1,10 +1,10 @@
 # Serves the site from https://flexget.com/
-name: Preview
+name: Docs
 
 on:
   push:
     branches:
-      - properdocs
+      - main
   workflow_dispatch:
 
 permissions: {}
@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  preview:
+  deploy:
     runs-on: ubuntu-latest
     permissions:
       contents: read
