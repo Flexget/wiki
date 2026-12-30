@@ -1,5 +1,5 @@
 site_name: FlexGet
-site_url: !ENV [SITE_URL, "https://flexget.com/"]
+site_url: https://flexget.com/
 repo_url: https://github.com/Flexget/Flexget
 repo_name: Flexget/Flexget
 edit_uri: ""
@@ -98,6 +98,7 @@ nav:
 
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/flexget-logo.png
   favicon: assets/flexget-logo.png
   icon:
@@ -244,6 +245,7 @@ plugins:
         FilterOperations.md: Entry.md
         Filtering.md: Entry.md
         GitHubInstall.md: Install/Source.md
+        GlobalSection.md: Configuration.md
         InstallWizard.md: Install.md
         InstallWizard/BuffaloLinkstation.md: Install.md
         InstallWizard/Docker.md: Install/Docker.md
@@ -263,6 +265,8 @@ plugins:
         InstallWizard/OSX/OtherMethods.md: Install.md
         InstallWizard/OSX/Python.md: Install.md
         InstallWizard/OpenWrt.md: Install.md
+        InstallWizard/Partial/Crontab.md: Install/Autostart.md
+        InstallWizard/Partial/InstallVirtualenv.md: Install.md
         InstallWizard/Plugbox.md: Install.md
         InstallWizard/QNAP.md: Install.md
         InstallWizard/RPi4Lite.md: Install/pip.md
@@ -286,6 +290,7 @@ plugins:
         LazyField.md: Entry.md
         PitFalls.md: Configuration/YAML.md
         PluginError.md: Developers/Plugin.md
+        Plugins/anime_relations.md: Plugins.md
         Plugins/Searches.md: Searches.md
         Plugins/horriblesubs.md: Searches.md
         Searches/1337x.md: Searches.md
@@ -302,6 +307,7 @@ plugins:
         Plugins/urlrewrite_newznab.md: Searches/newznab.md
         Searches/urlrewrite_newznab.md: Searches/newznab.md
         Searches/filelist.md: Searches/filelist_api.md
+        RSS.md: Plugins/rss.md
         Resolvers.md: URLRewriters.md
         Roadmap.md: Developers.md
         StillConfusedYaml.md: Configuration/YAML.md
@@ -310,11 +316,14 @@ plugins:
         Trakt_Authentication.md: CLI/trakt.md
         Upgrade/AutoUpgrade.md: Upgrade.md
         Upgrade/Git.md: Upgrade.md
+        Upgrade/Partial/Backup.md: Upgrade.md
+        Upgrade/Partial/Verify.md: Upgrade.md
         Upgrade/Pip.md: Upgrade.md
         WatchDirectory.md: Configuration.md
         Web-UI/v1.md: Web-UI.md
         Web-UI/v2.md: Web-UI.md
         YamlTutorial.md: Configuration/YAML.md
+        home.md: index.md
 
 extra_css:
   - assets/extra.css
