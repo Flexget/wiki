@@ -11,12 +11,13 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---60bea13852372711c083572899f717cc64ca444e--->
+<!---cb9350dcba199af7beda65a39685b4a375a6a4ad--->
 
 ## 3.24.1.dev (unreleased)
 
 ### Fixed
 
+- regexp_list - Fix crash in regexp-list list command
 - seen - Correct help of seen forget command
 - regexp_list - Fix crash when deleting a regexp that is not in the list
 - series - allow season 0 specials before begin in tracking check
