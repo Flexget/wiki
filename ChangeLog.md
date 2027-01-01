@@ -11,9 +11,14 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---2463d68c810c3482329548b6decc8c01a00a2f03--->
+<!---7bb37cba52fc9b567bfba10b2c2e8efae554e994--->
 
 ## 3.25.2.dev (unreleased)
+
+### Fixed
+
+- cli - Clarify --inject argument order
+- cli - List --inject in `flexget execute --help`
 
 <!---593362273cdddf4fe49b4243715661239d4e70b0--->
 
