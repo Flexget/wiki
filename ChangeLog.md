@@ -11,9 +11,15 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---fe4f8c539d76a42f3c9947a12ca080ba6989af62--->
+<!---69df072a00705bab3cc19931a14fc87a81ff48e6--->
 
-## 3.25.2.dev (unreleased)
+## 3.25.3.dev (unreleased)
+
+<!---c00751bf0895c47958b189ce4c694f7e1f4360f0--->
+
+## 3.25.2 (2027-01-01)
+
+[all commits](https://github.com/Flexget/Flexget/compare/v3.25.1...v3.25.2)
 
 ### Fixed
 
@@ -26,8 +32,6 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 ### Added
 
 - Anime mode for series (`identified_by: anime`)
-
-<!---593362273cdddf4fe49b4243715661239d4e70b0--->
 
 ## 3.25.1 (2026-12-31)
 
