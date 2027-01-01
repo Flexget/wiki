@@ -11,12 +11,13 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---7bb37cba52fc9b567bfba10b2c2e8efae554e994--->
+<!---16d4beeb62303936705065b7c5f2b4be37739068--->
 
 ## 3.25.2.dev (unreleased)
 
 ### Fixed
 
+- parsing - Keep color range in guessit parser quality
 - cli - Clarify --inject argument order
 - cli - List --inject in `flexget execute --help`
 
