@@ -11,7 +11,7 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---16d4beeb62303936705065b7c5f2b4be37739068--->
+<!---d995b5c6ef759bceb8ca6dd05c69003c12c331f5--->
 
 ## 3.25.2.dev (unreleased)
 
@@ -20,6 +20,10 @@ This changelog is in progress. It can be manually updated via the wiki, but is a
 - parsing - Keep color range in guessit parser quality
 - cli - Clarify --inject argument order
 - cli - List --inject in `flexget execute --help`
+
+### Added
+
+- Anime mode for series (`identified_by: anime`)
 
 <!---593362273cdddf4fe49b4243715661239d4e70b0--->
 
