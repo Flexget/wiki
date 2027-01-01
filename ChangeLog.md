@@ -11,12 +11,14 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---d995b5c6ef759bceb8ca6dd05c69003c12c331f5--->
+<!---fe4f8c539d76a42f3c9947a12ca080ba6989af62--->
 
 ## 3.25.2.dev (unreleased)
 
 ### Fixed
 
+- templates - Drop the encoding regression test
+- templates - Read template files as UTF-8 in the templates command
 - parsing - Keep color range in guessit parser quality
 - cli - Clarify --inject argument order
 - cli - List --inject in `flexget execute --help`
