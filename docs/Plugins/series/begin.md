@@ -8,9 +8,9 @@ If you already have part of a show and need to specify where FlexGet should begi
 
 ## Valid Values
 
-The begin option can be set on series that are use 'ep', 'sequence', or 'date' `identified_by` mode. Setting the `begin` option will also set `identified_by` for the series, based on the format of the episode identifier used. Format for episode identifiers is as follows:
+The begin option can be set on series that use 'ep', 'anime', 'sequence', or 'date' `identified_by` mode. Setting the `begin` option will also set `identified_by` for the series, based on the format of the episode identifier used. Format for episode identifiers is as follows:
 
-**ep:** SXXEYY, e.g. `S03E04`
+**ep** and **anime:** SXXEYY, e.g. `S03E04`
 
 **sequence:** Just the episode number, e.g. `13`
 
