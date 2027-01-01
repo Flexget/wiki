@@ -56,6 +56,8 @@ To update this table, you can run `flexget wiki-qualities` which will output the
 |            | cam       |       |             |        |
 |            | workprint |       |             |        |
 
+See [how releases are detected](../Qualities.md#how-releases-are-detected) for the names used in releases, such as `DV` and `DDP5.1`.
+
 ## Requirements
 
 In your config, you are not limited to specifying a single quality you want, you can specify individual values, or ranges, in all five categories. Any category you do not specify in your requirements implies that any value is ok for that category.
