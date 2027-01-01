@@ -50,7 +50,7 @@ series:
 *   Batches (`01-12`) and partial episodes (`12.5`) are not accepted.
 *   OVAs, omake and other extras are not mistaken for regular episodes.
 *   Episodes are stored as `ep`, so that is what `flexget series show` displays. Use the same format for [begin](begin.md), e.g. `S02E05`.
-*   [next_series_episodes](../next_series_episodes.md) searches with `S02E05` and `2x05`, so it may not find releases that are only numbered like `S2 - 05`.
+*   [next_series_episodes](../next_series_episodes.md) searches with `S02E05`, `2x05` and `S2 05`, or just `05` for the first season.
 
 **Note:** When changing a series from `sequence` to `anime`, episodes that were already downloaded can be accepted again, because `5` and `S01E05` are different episodes in the history. Set [begin](begin.md) to the next episode you need to avoid this.
 
