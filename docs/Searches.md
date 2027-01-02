@@ -38,6 +38,7 @@ These work with many sites, and are the best place to start.
 | [newznab](Searches/newznab.md) | Usenet indexers |
 | [search_rss](Searches/search_rss.md) | Sites that offer search results as a feed |
 | [gazelle](Searches/gazelle.md) | Torrent sites that run on Gazelle |
+| [botarr_search](Searches/botarr_search.md) | XDCC packs on IRC, through Botarr |
 
 ## Public sites
 
