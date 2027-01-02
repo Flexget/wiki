@@ -97,6 +97,8 @@ Input plugins designed to retrieve data from 3rd party software, such as Sonarr,
 
 | Keyword | Description |
 | --- | --- |
+| [botarr_history](Plugins/botarr_history.md) | Create entries from the download history of Botarr. |
+| [botarr_search](Searches/botarr_search.md) | Search XDCC packs through Botarr. |
 | [couchpotato_list ](Plugins/List/couchpotato_list.md) | Produce entries from couchpotato wanted movies list. [Managed List](Plugins/List.md) |
 | [floppy_list](Plugins/List/floppy_list.md) | Produce entries from the lists and collection of a Floppy server. [Managed List](Plugins/List.md) |
 | [from_deluge](Plugins/from_deluge.md) | Use torrents loaded in a Deluge daemon as input. |
@@ -219,6 +221,7 @@ Send accepted entries to 3rd party software, usually downloaders.
 | **Keyword** | **Description** |
 | --- | --- |
 | [aria2](Plugins/aria2.md) | Pass URIs to be downloaded to the aria2 downloader. |
+| [botarr](Plugins/botarr.md) | Download XDCC packs from IRC with Botarr. |
 | [deluge](Plugins/deluge.md) | Pass torrents directly to deluge bittorrent client, supporting magnet links. |
 | [nzbget](Plugins/nzbget.md) | Download nzbs with nzbget. |
 | [pyload](Plugins/pyload.md) | http://pyload.net/. |
