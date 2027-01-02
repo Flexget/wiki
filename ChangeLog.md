@@ -11,9 +11,15 @@ dateCreated: 2022-09-18T04:48:39.193Z
 # Changelog
 This changelog is in progress. It can be manually updated via the wiki, but is also updated automatically via select commit messages and new releases. The two comment lines with git hashes (`<!---a1234--->`) must not be changed or removed.
 
-<!---69df072a00705bab3cc19931a14fc87a81ff48e6--->
+<!---a2b3396104f58554b815d3144c07db981ae337f8--->
 
 ## 3.25.3.dev (unreleased)
+
+### Fixed
+
+- thetvdb - Simplify name lookup fallback handling
+- thetvdb - Address review feedback on name lookup fallback
+- thetvdb - Fall back to TVMaze when name search returns 404
 
 <!---c00751bf0895c47958b189ce4c694f7e1f4360f0--->
 
