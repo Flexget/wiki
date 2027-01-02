@@ -54,6 +54,7 @@ nav:
           - database: CLI/database.md
       - Series and lists:
           - series: CLI/series.md
+          - series-list: CLI/series-list.md
           - movie-list: CLI/movie-list.md
           - entry-list: CLI/entry-list.md
           - regexp-list: CLI/regexp-list.md

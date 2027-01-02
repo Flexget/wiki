@@ -54,6 +54,7 @@ With Docker, run commands inside the container: `docker compose exec flexget fle
 | Command | Purpose |
 | --- | --- |
 | [`series`](CLI/series.md) | See and manage the series you follow |
+| [`series-list`](CLI/series-list.md) | Manage series lists |
 | [`movie-list`](CLI/movie-list.md) | Manage movie lists |
 | [`entry-list`](CLI/entry-list.md) | Manage entry lists |
 | [`regexp-list`](CLI/regexp-list.md) | Manage lists of regular expressions |

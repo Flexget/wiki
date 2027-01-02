@@ -24,6 +24,12 @@ To set `begin` for a show from the [CLI](/CLI/series), use the `series begin` co
 flexget series begin "Name of Series" S02E01
 ```
 
+For a series on a [series_list](../List/series_list.md), you can also set it when adding the series, before any task follows it:
+
+```bash
+flexget series-list add "my shows" "Name of Series" --begin S02E01
+```
+
 ## Setting from config
 
 You can also set `begin` directly from a task config:

@@ -127,6 +127,7 @@ Input plugins that will generate entries based on preexisting data in FlexGet.
 | [inputs](Plugins/inputs.md) | Configure the same input plugin multiple times in one task. |
 | [entry_list](Plugins/List/entry_list.md) | Use or add entries to a custom made entry list. [Managed List](Plugins/List.md) |
 | [movie_list](Plugins/List/movie_list.md) | Use or add entries to a custom made movie list. [Managed List](Plugins/List.md) |
+| [series_list](Plugins/List/series_list.md) | Use or add entries to a custom made series list. [Managed List](Plugins/List.md) |
 | [subtitle_list](Plugins/List/subtitle_list.md) | Use or add entries to a custom made subtitle list. [Managed List](Plugins/List.md) |
 | [pending_list](Plugins/List/pending_list.md) | Manually approve entries. [Managed List](Plugins/List.md) |
 
