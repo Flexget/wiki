@@ -31,6 +31,9 @@ CONFIGS = re.compile(r"^( *)```yaml[^\n]*\n(.*?)^\1```", re.S | re.M)
 EXAMPLES = re.compile(r"^( *)```bash[^\n]*\n(.*?)^\1```", re.S | re.M)
 # Only useful when developing FlexGet
 NO_PAGE = {"perf-test", "wiki-qualities"}
+# Options whose description was lost. Fails the first run, so that automation doesn't commit it: the option may also
+# be documented too early. Run again to confirm that it is gone.
+REMOVED = set()
 # Where FlexGet's own help is missing or wrong
 HELP = {
     "--test": "Show what would happen, without changing anything.",
@@ -140,6 +143,7 @@ def plugin_table(name, without, old):
         rows.append(f"| `{option}` | {values(sub)} | {default} | {descriptions.pop(option, 'TODO')} |")
     if descriptions:
         print(f"options of {name} that no longer exist: {', '.join(descriptions)}")
+        REMOVED.update(descriptions)
     return "| Option | Values | Default | Description |\n| --- | --- | --- | --- |\n" + "\n".join(rows)
 
 
@@ -206,7 +210,7 @@ def main():
             print(f"NO PAGE for {name}")
             failed = True
     print(f"checked against FlexGet {flexget.__version__}")
-    return failed
+    return failed or bool(REMOVED)
 
 
 if __name__ == "__main__":
