@@ -1,0 +1,56 @@
+# Keeps the docs up to date with FlexGet releases, which are made daily at 15:00 UTC
+name: FlexGet release
+
+on:
+  schedule:
+    - cron: 30 16 * * *
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: flexget-release
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write # to start the Docs workflow
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+      - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
+      - name: Find the latest release
+        run: |
+          tag=$(gh release view -R Flexget/Flexget --json tagName -q .tagName)
+          echo "VERSION=${tag#v}" >> "$GITHUB_ENV"
+      - name: Merge pull requests that waited for it
+        run: python3 merge_released.py "$VERSION"
+      - name: Update the references
+        if: ${{ !cancelled() && env.VERSION }}
+        run: |
+          git pull --ff-only
+          sed -i "s/^  FLEXGET: .*/  FLEXGET: \"$VERSION\"/" taskfile.yml
+          if git diff --quiet; then
+            exit 0
+          fi
+          task docs:cli
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update references to FlexGet $VERSION"
+          git pull --rebase  # the changelog may have been updated meanwhile
+          git push
+      - name: Deploy the site
+        # Pushes made with the token of a workflow don't start other workflows
+        if: ${{ !cancelled() }}
+        run: |
+          git fetch origin main
+          if [ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]; then
+            gh workflow run docs.yml --ref main
+          fi

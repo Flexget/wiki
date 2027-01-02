@@ -14,7 +14,7 @@ FlexGet is written in Python and developed by volunteers on [GitHub](https://git
 ## Ways to help
 
 - [Report a bug](Help.md#report-a-bug).
-- Improve this documentation. Even telling us what was confusing is useful.
+- Improve this documentation, in the [wiki repository](https://github.com/Flexget/wiki). Even telling us what was confusing is useful.
 - Fix a bug, or add a plugin.
 - Work on the [web interface](https://github.com/Flexget/webui), which is made with React.
 
@@ -105,3 +105,13 @@ flexget --profile flexget.profile execute --tasks movies
 cd ~/.flexget
 printf 'sort cumtime\nstats 30\n' | python3 -m pstats flexget.profile
 ```
+
+## Document your change
+
+The documentation is in the [wiki repository](https://github.com/Flexget/wiki), so a new plugin or option needs a second pull request there. Add a line with the number of your FlexGet pull request to its description:
+
+```text
+Depends-on: Flexget/Flexget#1234
+```
+
+It is then merged automatically after your change has been released. Pull requests from forks must be approved first, and drafts are never merged.
