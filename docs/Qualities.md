@@ -32,6 +32,23 @@ To update this table, you can run `flexget wiki-qualities` which will output the
 |            | cam       |       |             |        |
 |            | workprint |       |             |        |
 
+### How releases are detected
+
+The quality is detected from the release name. Some values have names that differ from what is used in releases:
+
+| Category    | Value         | Release name contains, for example                  |
+|-------------|---------------|-----------------------------------------------------|
+| Color Range | `hybrid_hdr`  | More than one HDR format: `DV.HDR`, `DV.HDR10+`     |
+| Color Range | `dolbyvision` | `DV`, `DoVi`, `Dolby.Vision`                        |
+| Color Range | `hdrplus`     | `HDR10+`, `HDR10Plus`, `HDR10P`                     |
+| Color Range | `hdr`         | `HDR`, `HDR10`                                      |
+| Color Range | `10bit`       | `10bit`, `Hi10P`                                    |
+| Color Range | `8bit`        | `8bit`, `SDR`                                       |
+| Audio       | `dd+5.1`      | `DDP5.1`, `DD+5.1`, `DDPA5.1`, `DDP5.1.Atmos`       |
+| Audio       | `dd5.1`       | `DD5.1`                                             |
+
+Other channel counts, such as `DD2.0` and `DDP7.1`, are also detected as `dd5.1` and `dd+5.1`, but not when using the `guessit` [parser](Plugins/parsing.md).
+
 ## Requirements
 
 In your config, you are not limited to specifying a single quality you want, you can specify individual values, or ranges, in all five categories. Any category you do not specify in your requirements implies that any value is ok for that category.
@@ -100,6 +117,14 @@ There has been some confusion as to how to use this new system to specify some c
 
 **Standard HDTV Release**
 If you want to only download 'standard' HDTV releases, you also have to specify a resolution requirement, so that your filter does not include 720p HDTV releases as well: `hdtv <720p`
+
+**HDR Release**
+Use `hdr+` to accept any HDR release. Just `hdr` does not accept `hdrplus`, `dolbyvision` or `hybrid_hdr`.
+
+If your device does not support Dolby Vision, use `hdr|hdrplus|hybrid_hdr`. This leaves out releases that only have Dolby Vision, but accepts those that have another HDR format as well.
+
+**Audio**
+If you require a value and the release name does not mention that category at all, the release is not accepted. Only exclusions such as `!dts` allow it. For example `2160p dd5.1+` does not accept `Show.S01E01.2160p.WEB.H265-GROUP`, whatever audio it really has.
 
 **720p Release**
 Just using `720p` as the requirement will work out well in most cases, but you may also want to also exclude things like preair releases. In this case you can make a minimum source requirement in addition to the resolution requirement: `720p hdtv+`
