@@ -14,9 +14,9 @@ series:
       identified_by: ep
 ```
 
-Possible values: `ep`, `sequence`, `date`, `id`, `auto`
+Possible values: `ep`, `anime`, `sequence`, `date`, `id`, `auto`
 
-Default value is `auto` which uses episode history to detect what to use. In absence of reliable history all formats are accepted.
+Default value is `auto` which uses episode history to detect what to use. In absence of reliable history all formats are accepted, except `anime`, which always has to be set explicitly.
 
 ### What is "ep"
 
@@ -26,6 +26,33 @@ Series which are identified by season, episode.
 
 *   S01E02
 *   01x02
+
+### What is "anime"
+
+Same as `ep`, but also understands the numbering used in fansub releases. Use it for anime that is released in seasons, or whose releases mix both numbering styles.
+
+```yaml
+series:
+  - some anime:
+      identified_by: anime
+```
+
+| Title | Episode |
+| --- | --- |
+| `[Group] Some Anime - 05 [1080p]` | S01E05 |
+| `[Group] Some Anime S2 - 05 [1080p]` | S02E05 |
+| `[Group] Some Anime 2nd Season - 05 [1080p]` | S02E05 |
+| `[Group] Some Anime - 05v2 [1080p]` | S01E05, as a [proper](propers.md) |
+| `[Group] Some Anime - 1105 [1080p]` | S01E1105 |
+| `Some Anime S02E05 1080p WEB` | S02E05 |
+
+*   The season is 1 when the title does not have one.
+*   Batches (`01-12`) and partial episodes (`12.5`) are not accepted.
+*   OVAs, omake and other extras are not mistaken for regular episodes.
+*   Episodes are stored as `ep`, so that is what `flexget series show` displays. Use the same format for [begin](begin.md), e.g. `S02E05`.
+*   [next_series_episodes](../next_series_episodes.md) searches with `S02E05`, `2x05` and `S2 05`, or just `05` for the first season.
+
+**Note:** When changing a series from `sequence` to `anime`, episodes that were already downloaded can be accepted again, because `5` and `S01E05` are different episodes in the history. Set [begin](begin.md) to the next episode you need to avoid this.
 
 ### What is "sequence"
 

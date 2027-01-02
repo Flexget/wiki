@@ -21,7 +21,7 @@ next_series_episodes:
   from_start: yes
 ```
 
-**NOTE**: This requires the [`series`](series.md) option [`identified_by`](series/identified_by.md) to be present and set to `ep`.
+**NOTE**: This requires the [`series`](series.md) option [`identified_by`](series/identified_by.md) to be present and set to `ep` or `anime`.
 
 ### Backfill
 
