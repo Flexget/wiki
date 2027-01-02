@@ -8,6 +8,7 @@ Generates [series](series.md) plugin configuration from titles produced by any i
 
 Commonly used with:
 
+*   [series_list](List/series_list.md)
 *   [trakt_list](List/trakt_list.md)
 *   [thetvdb_list](List/thetvdb_list.md)
 *   [filesystem](filesystem.md)

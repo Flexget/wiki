@@ -28,6 +28,7 @@ Managed list plugins are a class of plugin which work as input plugins, but can 
 | [plex_watchlist](List/plex_watchlist.md) | Use or add entries from plex |
 | [radarr_list](List/radarr_list.md) | Use or add entries from Radarr. |
 | [regexp_list](List/regexp_list.md) | Use or add entries to a custom made regexp list. |
+| [series_list](List/series_list.md) | Use or add entries to a custom made series list. |
 | [sonarr_list](List/sonarr_list.md) | Use or add entries from Sonarr shows. |
 | [subtitle_list](List/subtitle_list.md) | Use or add entries to a custom made subtitle list. |
 | [thetvdb_list ](List/thetvdb_list.md) | Use or add entries from your TheTVDB favorites list. |
